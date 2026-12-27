@@ -8,7 +8,7 @@ Serviço **splitters-service**, porta **8102**, atrás do `dev_SpringBoot_Gatewa
 > **Estado: esqueleto.** Sobe, expõe `/actuator/health` (público; o resto exige JWT) e tem build, Checkstyle e JaCoCo ativos, mas **a lógica ainda está no
 > monólito**. As rotas abaixo são o contrato que este serviço precisa atender, idêntico ao do BFF atual (`contract/routes.json`).
 
-## Rotas que este serviço deve atender (9)
+## Rotas que este serviço deve atender (71)
 
 | Método | Rota | Acesso |
 |---|---|---|
@@ -20,7 +20,14 @@ Serviço **splitters-service**, porta **8102**, atrás do `dev_SpringBoot_Gatewa
 | `GET` | `/api/v1/splitters/recuperarToken` | autenticada |
 | `POST` | `/api/v1/splitters/rotas-por-pppoe` | autenticada |
 | `GET` | `/api/v1/splitters/solicitacoes/cliente/{clientId}` | autenticada |
+| `POST` | `/api/v1/splitters/massivas/abrir-evento` | autenticada |
+| `GET` | `/api/v1/splitters/massivas/abrir-evento/{chave}` | autenticada |
+| `POST` | `/api/v1/splitters/massivas/finalizar` | autenticada |
+| `PATCH` | `/api/v1/splitters/massivas/{protocol}/previsao` | autenticada |
 | `GET` | `/api/v1/splitters/{splitterId}` | autenticada |
+
+Mais as 58 leituras e integrações das telas, em `/api/v1/splitters/painel/**`: ver [docs/PAINEL.md](docs/PAINEL.md).
+Gravações de massiva (Voalle + MariaDB): ver [docs/MASSIVAS.md](docs/MASSIVAS.md).
 
 ## Desenvolvimento
 
@@ -64,3 +71,7 @@ O branch `staging` recebe o código mais atualizado: `main` → `staging` antes 
 O código dos endpoints deste serviço **já foi movido** do BFF original (`dev_SpringBoot_APIGateway`) para cá: controllers, services, repositórios e testes, com a mesma resposta (o contrato fica em `contract/routes.json`). O gateway roteia estas rotas para este serviço.
 
 Variáveis de ambiente de banco/integração: ver `.env.example`. No stage elas são definidas na stack do Portainer.
+
+## Massivas: gravação no Elleven e no MariaDB
+
+As rotas `/api/v1/splitters/massivas/*` gravam nos dois lados ou em nenhum. Ordem, compensação e configuração em [docs/MASSIVAS.md](docs/MASSIVAS.md).

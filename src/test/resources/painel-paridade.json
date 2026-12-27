@@ -1,0 +1,4519 @@
+{
+ "agora": "2026-06-30T12:00:00.000Z",
+ "linhas": [
+  {
+   "contractId": null,
+   "canceledAt": "2026-04-27T09:16:34.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "AP1",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 165,
+   "canceledAt": "2025-09-10T11:19:17.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP3",
+   "splitterTitle": "COND. X – 5°",
+   "city": ""
+  },
+  {
+   "contractId": 115,
+   "canceledAt": "2025-09-18T11:43:29.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "AP1",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 109,
+   "canceledAt": "2025-09-16T06:22:26.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "",
+   "city": ""
+  },
+  {
+   "contractId": 44,
+   "canceledAt": "2025-09-08T11:45:09.000Z",
+   "motive": "Desistência",
+   "accessPoint": null,
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": null
+  },
+  {
+   "contractId": 90,
+   "canceledAt": "2026-05-31T11:40:14.000Z",
+   "motive": "Desistência",
+   "accessPoint": "AP3",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 192,
+   "canceledAt": "2026-03-30T09:09:08.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": null
+  },
+  {
+   "contractId": 91,
+   "canceledAt": "2026-03-20T09:17:05.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "AP 2",
+   "splitterTitle": "",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 251,
+   "canceledAt": "2025-12-23T06:46:41.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 80,
+   "canceledAt": "2026-04-25T07:53:12.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "AP1",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 39,
+   "canceledAt": "2025-09-16T06:22:44.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP3",
+   "splitterTitle": "BL",
+   "city": ""
+  },
+  {
+   "contractId": 156,
+   "canceledAt": "2026-04-02T09:53:30.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": null,
+   "splitterTitle": "COND. X – 5°",
+   "city": ""
+  },
+  {
+   "contractId": 239,
+   "canceledAt": "2025-12-01T08:04:02.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": null,
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 80,
+   "canceledAt": "2025-10-09T06:35:13.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": null,
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 248,
+   "canceledAt": "2026-03-08T09:22:38.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": null,
+   "splitterTitle": "",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 35,
+   "canceledAt": "2025-09-04T11:00:50.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": null,
+   "splitterTitle": "COND. X – 5°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 70,
+   "canceledAt": "2025-11-14T03:07:50.000Z",
+   "motive": "",
+   "accessPoint": "AP1",
+   "splitterTitle": "BL",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 23,
+   "canceledAt": "2026-03-23T03:24:28.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP1",
+   "splitterTitle": "BL",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 167,
+   "canceledAt": "2026-06-11T07:47:32.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 191,
+   "canceledAt": "2025-10-17T08:53:57.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP3",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 178,
+   "canceledAt": "2026-03-20T09:24:07.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "AP 2",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 239,
+   "canceledAt": "2025-11-10T05:47:59.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "AP3",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 101,
+   "canceledAt": "2026-05-30T04:18:41.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": null,
+   "splitterTitle": "COND. X – 5°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 18,
+   "canceledAt": "2025-11-04T07:54:31.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": "AP1",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": null
+  },
+  {
+   "contractId": 133,
+   "canceledAt": "2026-03-04T05:01:13.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 168,
+   "canceledAt": "2026-05-07T05:07:14.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 155,
+   "canceledAt": "2025-09-10T05:03:31.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP 2",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 188,
+   "canceledAt": "2026-01-31T10:19:58.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP 2",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 66,
+   "canceledAt": "2025-10-13T10:52:33.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": null
+  },
+  {
+   "contractId": 148,
+   "canceledAt": "2025-11-02T05:42:55.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "",
+   "splitterTitle": "CNA-3-14",
+   "city": null
+  },
+  {
+   "contractId": 15,
+   "canceledAt": "2026-05-20T07:30:49.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "",
+   "splitterTitle": "",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 206,
+   "canceledAt": "2026-03-25T07:44:52.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "AP1",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": ""
+  },
+  {
+   "contractId": 231,
+   "canceledAt": "2025-10-03T04:46:44.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "AP3",
+   "splitterTitle": "",
+   "city": ""
+  },
+  {
+   "contractId": 190,
+   "canceledAt": "2026-02-06T10:58:16.000Z",
+   "motive": "Outro",
+   "accessPoint": null,
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": ""
+  },
+  {
+   "contractId": 47,
+   "canceledAt": "2026-02-20T07:04:43.000Z",
+   "motive": "Desistência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 162,
+   "canceledAt": "2025-11-02T04:56:37.000Z",
+   "motive": null,
+   "accessPoint": "AP1",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": null
+  },
+  {
+   "contractId": 63,
+   "canceledAt": "2026-05-04T07:27:24.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": "AP3",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 20,
+   "canceledAt": "2026-06-04T05:35:11.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "AP 2",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 139,
+   "canceledAt": "2025-11-12T04:20:03.000Z",
+   "motive": "Outro",
+   "accessPoint": "",
+   "splitterTitle": "COND. X – 5°",
+   "city": null
+  },
+  {
+   "contractId": 108,
+   "canceledAt": "2026-03-14T10:04:58.000Z",
+   "motive": "Falta de contato",
+   "accessPoint": "AP3",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": null
+  },
+  {
+   "contractId": 183,
+   "canceledAt": "2025-12-21T07:03:57.000Z",
+   "motive": "",
+   "accessPoint": null,
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": null,
+   "canceledAt": "2026-03-18T09:32:30.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": ""
+  },
+  {
+   "contractId": 247,
+   "canceledAt": "2025-12-28T07:10:14.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": null,
+   "splitterTitle": "",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 151,
+   "canceledAt": "2026-06-09T11:12:06.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": "AP1",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": null
+  },
+  {
+   "contractId": 144,
+   "canceledAt": "2025-09-19T05:09:47.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": "AP1",
+   "splitterTitle": "COND. X – 5°",
+   "city": ""
+  },
+  {
+   "contractId": 38,
+   "canceledAt": "2025-11-02T05:54:03.000Z",
+   "motive": "",
+   "accessPoint": "AP1",
+   "splitterTitle": "",
+   "city": null
+  },
+  {
+   "contractId": 193,
+   "canceledAt": "2026-02-18T04:00:22.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": ""
+  },
+  {
+   "contractId": 6,
+   "canceledAt": "2026-03-21T10:57:49.000Z",
+   "motive": "Falta de contato",
+   "accessPoint": "AP3",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": null
+  },
+  {
+   "contractId": 41,
+   "canceledAt": "2026-04-27T09:44:54.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "",
+   "splitterTitle": "COND. X – 5°",
+   "city": null
+  },
+  {
+   "contractId": 97,
+   "canceledAt": "2026-01-09T04:23:41.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": null,
+   "splitterTitle": "SEM NUMERO",
+   "city": null
+  },
+  {
+   "contractId": 117,
+   "canceledAt": "2025-11-27T02:55:55.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP3",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": null
+  },
+  {
+   "contractId": 162,
+   "canceledAt": "2026-01-09T02:56:59.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP3",
+   "splitterTitle": "BL",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 14,
+   "canceledAt": "2026-03-21T11:37:50.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP 2",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 227,
+   "canceledAt": "2026-04-27T06:29:11.000Z",
+   "motive": "Falta de contato",
+   "accessPoint": "AP 2",
+   "splitterTitle": "CNA-3-14",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 118,
+   "canceledAt": "2026-01-15T09:18:02.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP3",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 168,
+   "canceledAt": "2025-12-21T03:24:55.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": null,
+   "splitterTitle": "COND. X – 5°",
+   "city": null
+  },
+  {
+   "contractId": 6,
+   "canceledAt": "2025-10-25T11:06:25.000Z",
+   "motive": "Desistência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 235,
+   "canceledAt": "2026-01-19T11:27:37.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "AP1",
+   "splitterTitle": "SEM NUMERO",
+   "city": ""
+  },
+  {
+   "contractId": 191,
+   "canceledAt": "2026-05-26T06:28:53.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 135,
+   "canceledAt": "2026-04-02T11:01:48.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "",
+   "splitterTitle": "COND. X – 5°",
+   "city": ""
+  },
+  {
+   "contractId": 121,
+   "canceledAt": "2026-06-27T03:45:07.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": null,
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 42,
+   "canceledAt": "2026-06-14T07:58:39.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 17,
+   "canceledAt": "2026-02-07T05:05:49.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "AP 2",
+   "splitterTitle": "CNA-3-14",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 60,
+   "canceledAt": "2026-01-27T10:39:37.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 178,
+   "canceledAt": "2025-09-20T06:50:53.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 86,
+   "canceledAt": "2026-01-02T05:50:30.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": null,
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 50,
+   "canceledAt": "2025-09-14T09:26:21.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP1",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": null
+  },
+  {
+   "contractId": 184,
+   "canceledAt": "2026-01-02T03:56:26.000Z",
+   "motive": "Mudou de cidade",
+   "accessPoint": "AP1",
+   "splitterTitle": "BL",
+   "city": ""
+  },
+  {
+   "contractId": 19,
+   "canceledAt": "2025-10-27T05:50:01.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": "AP3",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 75,
+   "canceledAt": "2026-02-09T11:27:06.000Z",
+   "motive": "",
+   "accessPoint": "AP 2",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 152,
+   "canceledAt": "2026-06-14T06:17:04.000Z",
+   "motive": "",
+   "accessPoint": "AP 2",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 161,
+   "canceledAt": "2025-10-29T05:59:16.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 118,
+   "canceledAt": "2026-04-08T09:37:47.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP3",
+   "splitterTitle": "CNA-3-14",
+   "city": ""
+  },
+  {
+   "contractId": 170,
+   "canceledAt": "2026-04-20T10:16:16.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": "AP1",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 169,
+   "canceledAt": "2025-12-20T08:28:28.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": null,
+   "splitterTitle": "CNA-3-14",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 124,
+   "canceledAt": "2026-01-13T11:43:59.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 42,
+   "canceledAt": "2026-06-18T07:55:05.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": null,
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 152,
+   "canceledAt": "2025-10-23T09:17:20.000Z",
+   "motive": "Falta de contato",
+   "accessPoint": "AP1",
+   "splitterTitle": "BL",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 32,
+   "canceledAt": "2026-01-16T08:57:09.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": "AP3",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": ""
+  },
+  {
+   "contractId": 55,
+   "canceledAt": "2025-11-24T05:19:47.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP3",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 25,
+   "canceledAt": "2026-02-04T08:56:40.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": null,
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": ""
+  },
+  {
+   "contractId": 8,
+   "canceledAt": "2026-05-31T03:29:06.000Z",
+   "motive": "",
+   "accessPoint": "AP1",
+   "splitterTitle": "",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": null,
+   "canceledAt": "2026-06-23T11:55:27.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": null,
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": ""
+  },
+  {
+   "contractId": 36,
+   "canceledAt": "2026-01-13T09:44:56.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP1",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": null
+  },
+  {
+   "contractId": 105,
+   "canceledAt": "2026-04-07T08:39:24.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": null,
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 119,
+   "canceledAt": "2025-12-19T05:17:02.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP1",
+   "splitterTitle": "SEM NUMERO",
+   "city": null
+  },
+  {
+   "contractId": 183,
+   "canceledAt": "2026-06-18T08:31:27.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": null,
+   "splitterTitle": "BL",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 148,
+   "canceledAt": "2026-04-11T06:57:51.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": null,
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 143,
+   "canceledAt": "2026-01-18T10:28:16.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": "",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": null
+  },
+  {
+   "contractId": 187,
+   "canceledAt": "2025-11-11T08:16:30.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "AP1",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 236,
+   "canceledAt": "2026-05-14T10:07:20.000Z",
+   "motive": "",
+   "accessPoint": "AP1",
+   "splitterTitle": "",
+   "city": ""
+  },
+  {
+   "contractId": 81,
+   "canceledAt": "2025-12-20T10:16:16.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "AP3",
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 146,
+   "canceledAt": "2025-11-21T08:35:10.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 176,
+   "canceledAt": "2025-09-11T10:37:26.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 28,
+   "canceledAt": "2026-06-16T11:32:25.000Z",
+   "motive": "",
+   "accessPoint": "",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": ""
+  },
+  {
+   "contractId": 240,
+   "canceledAt": "2026-04-08T05:58:34.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP3",
+   "splitterTitle": "COND. X – 5°",
+   "city": ""
+  },
+  {
+   "contractId": 69,
+   "canceledAt": "2025-11-24T07:02:14.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "AP3",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": null
+  },
+  {
+   "contractId": 227,
+   "canceledAt": "2026-02-05T07:25:44.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": null
+  },
+  {
+   "contractId": 252,
+   "canceledAt": "2026-04-21T08:40:09.000Z",
+   "motive": "Mudou de cidade",
+   "accessPoint": "AP1",
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 5,
+   "canceledAt": "2026-04-04T04:13:50.000Z",
+   "motive": "Desistência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": ""
+  },
+  {
+   "contractId": 53,
+   "canceledAt": "2025-10-04T07:37:21.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP 2",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 138,
+   "canceledAt": "2025-10-02T03:46:55.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": "AP 2",
+   "splitterTitle": "BL",
+   "city": null
+  },
+  {
+   "contractId": 18,
+   "canceledAt": "2025-12-24T10:51:27.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "AP 2",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": null
+  },
+  {
+   "contractId": 221,
+   "canceledAt": "2026-03-05T08:32:13.000Z",
+   "motive": "",
+   "accessPoint": "AP1",
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 79,
+   "canceledAt": "2026-04-28T10:24:54.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": null,
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 235,
+   "canceledAt": "2025-10-01T04:40:35.000Z",
+   "motive": "Mudou de cidade",
+   "accessPoint": "",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": null
+  },
+  {
+   "contractId": 182,
+   "canceledAt": "2026-02-24T09:12:45.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP3",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 192,
+   "canceledAt": "2025-09-07T06:25:33.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": null,
+   "splitterTitle": "",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 243,
+   "canceledAt": "2026-02-11T09:03:47.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": "AP1",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 230,
+   "canceledAt": "2026-02-10T04:47:53.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": null,
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 208,
+   "canceledAt": "2026-01-29T10:08:18.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "AP 2",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 152,
+   "canceledAt": "2026-05-27T10:33:25.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": ""
+  },
+  {
+   "contractId": 104,
+   "canceledAt": "2025-12-05T06:26:21.000Z",
+   "motive": "Mudou de cidade",
+   "accessPoint": null,
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": ""
+  },
+  {
+   "contractId": 159,
+   "canceledAt": "2025-10-30T11:16:37.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 33,
+   "canceledAt": "2026-05-23T07:28:57.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "AP1",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 133,
+   "canceledAt": "2026-05-22T07:59:02.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": null,
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 150,
+   "canceledAt": "2026-05-13T11:54:39.000Z",
+   "motive": null,
+   "accessPoint": null,
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": null
+  },
+  {
+   "contractId": 42,
+   "canceledAt": "2026-03-08T10:25:55.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "AP1",
+   "splitterTitle": "SEM NUMERO",
+   "city": ""
+  },
+  {
+   "contractId": 199,
+   "canceledAt": "2025-12-25T08:43:50.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP1",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": null
+  },
+  {
+   "contractId": 34,
+   "canceledAt": "2025-12-31T06:37:32.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": "AP1",
+   "splitterTitle": "CNA-3-14",
+   "city": ""
+  },
+  {
+   "contractId": 141,
+   "canceledAt": "2025-12-21T06:20:36.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "AP3",
+   "splitterTitle": "COND. X – 5°",
+   "city": null
+  },
+  {
+   "contractId": 158,
+   "canceledAt": "2026-03-27T11:30:00.000Z",
+   "motive": "Desistência",
+   "accessPoint": null,
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 132,
+   "canceledAt": "2026-04-05T07:08:29.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP1",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": null,
+   "canceledAt": "2026-03-24T09:58:27.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP3",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": ""
+  },
+  {
+   "contractId": 175,
+   "canceledAt": "2026-06-23T07:10:25.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "AP3",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 16,
+   "canceledAt": "2025-10-28T04:50:58.000Z",
+   "motive": "Mudou de cidade",
+   "accessPoint": "",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": null
+  },
+  {
+   "contractId": 9,
+   "canceledAt": "2026-02-16T10:05:37.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP 2",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 254,
+   "canceledAt": "2026-06-16T10:26:42.000Z",
+   "motive": "Desistência",
+   "accessPoint": null,
+   "splitterTitle": "SEM NUMERO",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 18,
+   "canceledAt": "2026-06-19T07:53:29.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "AP 2",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 218,
+   "canceledAt": "2025-12-01T06:47:30.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "AP 2",
+   "splitterTitle": "CNA-3-14",
+   "city": null
+  },
+  {
+   "contractId": 60,
+   "canceledAt": "2025-10-08T10:44:23.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": null,
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 102,
+   "canceledAt": "2026-02-17T08:23:05.000Z",
+   "motive": "Mudou de cidade",
+   "accessPoint": null,
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": null
+  },
+  {
+   "contractId": 11,
+   "canceledAt": "2026-04-30T11:02:02.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP3",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": null
+  },
+  {
+   "contractId": 186,
+   "canceledAt": "2026-06-02T06:11:22.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "",
+   "splitterTitle": "CNA-3-14",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 156,
+   "canceledAt": "2026-06-02T08:41:57.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": ""
+  },
+  {
+   "contractId": 18,
+   "canceledAt": "2026-05-19T10:15:31.000Z",
+   "motive": null,
+   "accessPoint": "AP3",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 49,
+   "canceledAt": "2026-06-09T05:20:07.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": null,
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": ""
+  },
+  {
+   "contractId": 112,
+   "canceledAt": "2025-11-05T02:58:27.000Z",
+   "motive": null,
+   "accessPoint": "AP3",
+   "splitterTitle": "SEM NUMERO",
+   "city": ""
+  },
+  {
+   "contractId": 228,
+   "canceledAt": "2025-11-09T06:07:26.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 234,
+   "canceledAt": "2025-10-03T06:03:44.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "AP 2",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": ""
+  },
+  {
+   "contractId": 41,
+   "canceledAt": "2025-11-26T11:09:29.000Z",
+   "motive": "",
+   "accessPoint": "AP1",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 91,
+   "canceledAt": "2026-02-27T07:13:54.000Z",
+   "motive": "Desistência",
+   "accessPoint": "",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": null
+  },
+  {
+   "contractId": 63,
+   "canceledAt": "2026-02-09T04:35:11.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "AP3",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 94,
+   "canceledAt": "2025-12-08T02:57:05.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": null,
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 255,
+   "canceledAt": "2026-04-13T11:41:02.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 30,
+   "canceledAt": "2025-10-15T10:05:38.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP1",
+   "splitterTitle": "",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 181,
+   "canceledAt": "2025-11-16T07:20:54.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP1",
+   "splitterTitle": "CNA-3-14",
+   "city": null
+  },
+  {
+   "contractId": 42,
+   "canceledAt": "2025-12-24T10:45:35.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": null,
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 98,
+   "canceledAt": "2025-11-24T12:00:00.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": null
+  },
+  {
+   "contractId": 260,
+   "canceledAt": "2025-11-30T03:03:38.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": null,
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": ""
+  },
+  {
+   "contractId": 218,
+   "canceledAt": "2025-09-05T08:49:46.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": null,
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 12,
+   "canceledAt": "2025-11-16T04:57:47.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP3",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 23,
+   "canceledAt": "2026-03-15T07:24:36.000Z",
+   "motive": "",
+   "accessPoint": "AP 2",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": null
+  },
+  {
+   "contractId": 162,
+   "canceledAt": "2025-09-11T07:57:39.000Z",
+   "motive": "Desistência",
+   "accessPoint": "AP1",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": ""
+  },
+  {
+   "contractId": 149,
+   "canceledAt": "2025-09-08T07:53:03.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP3",
+   "splitterTitle": "BL",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 23,
+   "canceledAt": "2025-12-07T10:07:22.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 132,
+   "canceledAt": "2026-06-06T02:54:41.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "AP 2",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 201,
+   "canceledAt": "2026-06-23T09:56:32.000Z",
+   "motive": "Mudou de cidade",
+   "accessPoint": "AP 2",
+   "splitterTitle": "COND. X – 5°",
+   "city": null
+  },
+  {
+   "contractId": 192,
+   "canceledAt": "2026-04-02T11:32:50.000Z",
+   "motive": "Desistência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "SEM NUMERO",
+   "city": null
+  },
+  {
+   "contractId": 216,
+   "canceledAt": "2025-12-14T09:10:52.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "",
+   "splitterTitle": "SEM NUMERO",
+   "city": ""
+  },
+  {
+   "contractId": 26,
+   "canceledAt": "2026-02-10T07:25:49.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "AP3",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 43,
+   "canceledAt": "2026-03-05T11:05:07.000Z",
+   "motive": "Mudou de cidade",
+   "accessPoint": null,
+   "splitterTitle": "BL",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 7,
+   "canceledAt": "2026-04-21T04:48:19.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": null
+  },
+  {
+   "contractId": 73,
+   "canceledAt": "2025-09-25T07:33:27.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP3",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": null,
+   "canceledAt": "2026-04-25T04:22:03.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "AP3",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": null
+  },
+  {
+   "contractId": 155,
+   "canceledAt": "2025-11-10T11:59:00.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP1",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 50,
+   "canceledAt": "2026-03-10T03:25:17.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP3",
+   "splitterTitle": "",
+   "city": null
+  },
+  {
+   "contractId": 87,
+   "canceledAt": "2026-06-23T10:07:26.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP3",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 21,
+   "canceledAt": "2025-12-02T09:04:05.000Z",
+   "motive": null,
+   "accessPoint": null,
+   "splitterTitle": "COND. X – 5°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 49,
+   "canceledAt": "2026-02-11T08:02:19.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "AP 2",
+   "splitterTitle": "",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 158,
+   "canceledAt": "2025-09-23T09:47:43.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "AP 2",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 46,
+   "canceledAt": "2026-01-07T05:51:39.000Z",
+   "motive": "Outro",
+   "accessPoint": null,
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 182,
+   "canceledAt": "2026-01-14T02:53:58.000Z",
+   "motive": "Desistência",
+   "accessPoint": null,
+   "splitterTitle": "COND. X – 5°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 203,
+   "canceledAt": "2025-12-19T07:40:27.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "AP3",
+   "splitterTitle": "CNA-3-14",
+   "city": null
+  },
+  {
+   "contractId": 23,
+   "canceledAt": "2026-03-18T05:39:53.000Z",
+   "motive": "",
+   "accessPoint": "AP3",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": null
+  },
+  {
+   "contractId": 159,
+   "canceledAt": "2026-04-10T07:09:13.000Z",
+   "motive": "Mudou de cidade",
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 68,
+   "canceledAt": "2025-12-03T06:22:47.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": null,
+   "splitterTitle": "BL",
+   "city": ""
+  },
+  {
+   "contractId": 127,
+   "canceledAt": "2025-11-01T08:33:29.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "AP 2",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": ""
+  },
+  {
+   "contractId": 73,
+   "canceledAt": "2026-04-10T03:15:03.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": null
+  },
+  {
+   "contractId": 229,
+   "canceledAt": "2026-01-04T07:57:53.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP 2",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 107,
+   "canceledAt": "2026-02-17T08:28:20.000Z",
+   "motive": null,
+   "accessPoint": "AP3",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 131,
+   "canceledAt": "2026-05-05T10:50:07.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "AP3",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": null
+  },
+  {
+   "contractId": 205,
+   "canceledAt": "2025-11-21T09:08:51.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "",
+   "splitterTitle": "",
+   "city": ""
+  },
+  {
+   "contractId": 208,
+   "canceledAt": "2026-02-23T05:22:44.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 76,
+   "canceledAt": "2026-03-28T06:23:02.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP 2",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": ""
+  },
+  {
+   "contractId": 1,
+   "canceledAt": "2026-02-20T06:48:48.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP1",
+   "splitterTitle": "BL",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 37,
+   "canceledAt": "2025-09-09T08:49:59.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "",
+   "splitterTitle": "",
+   "city": null
+  },
+  {
+   "contractId": 61,
+   "canceledAt": "2025-09-05T09:08:05.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP3",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": null
+  },
+  {
+   "contractId": 124,
+   "canceledAt": "2026-05-29T03:21:53.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP1",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 81,
+   "canceledAt": "2026-05-01T04:58:01.000Z",
+   "motive": "",
+   "accessPoint": "",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 209,
+   "canceledAt": "2025-12-19T05:22:01.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP 2",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 33,
+   "canceledAt": "2025-09-29T04:03:00.000Z",
+   "motive": "Desistência",
+   "accessPoint": "AP3",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 173,
+   "canceledAt": "2026-04-10T04:19:00.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": null,
+   "splitterTitle": "BL",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 60,
+   "canceledAt": "2026-05-10T09:15:07.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP3",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": ""
+  },
+  {
+   "contractId": 179,
+   "canceledAt": "2026-05-29T04:56:22.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "CNA-3-14",
+   "city": null
+  },
+  {
+   "contractId": 78,
+   "canceledAt": "2026-04-06T09:53:38.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": "AP1",
+   "splitterTitle": "CNA-3-14",
+   "city": null
+  },
+  {
+   "contractId": 174,
+   "canceledAt": "2026-02-24T05:07:05.000Z",
+   "motive": null,
+   "accessPoint": "",
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 140,
+   "canceledAt": "2025-11-27T02:58:40.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": null
+  },
+  {
+   "contractId": 141,
+   "canceledAt": "2026-02-13T09:05:38.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP 2",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 102,
+   "canceledAt": "2025-09-17T07:54:50.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 29,
+   "canceledAt": "2025-12-07T04:51:47.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP1",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": null
+  },
+  {
+   "contractId": 137,
+   "canceledAt": "2026-02-28T08:27:27.000Z",
+   "motive": "Falta de contato",
+   "accessPoint": null,
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": ""
+  },
+  {
+   "contractId": 27,
+   "canceledAt": "2026-05-14T03:06:30.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "AP 2",
+   "splitterTitle": "BL",
+   "city": ""
+  },
+  {
+   "contractId": 78,
+   "canceledAt": "2026-05-04T07:44:34.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "",
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 148,
+   "canceledAt": "2025-10-18T09:57:28.000Z",
+   "motive": "Desistência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": null,
+   "canceledAt": "2026-02-22T06:24:36.000Z",
+   "motive": null,
+   "accessPoint": "AP 2",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": ""
+  },
+  {
+   "contractId": 63,
+   "canceledAt": "2026-04-20T05:50:12.000Z",
+   "motive": null,
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": null
+  },
+  {
+   "contractId": 96,
+   "canceledAt": "2025-09-12T06:58:57.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": "AP1",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": ""
+  },
+  {
+   "contractId": 219,
+   "canceledAt": "2026-02-01T10:37:06.000Z",
+   "motive": "Desistência",
+   "accessPoint": "AP1",
+   "splitterTitle": "CNA-3-14",
+   "city": null
+  },
+  {
+   "contractId": 117,
+   "canceledAt": "2026-05-25T03:41:15.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "AP3",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": null
+  },
+  {
+   "contractId": 172,
+   "canceledAt": "2026-06-15T05:34:06.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 182,
+   "canceledAt": "2026-06-29T11:20:29.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP1",
+   "splitterTitle": "BL",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 198,
+   "canceledAt": "2026-02-16T05:43:17.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "",
+   "splitterTitle": "SEM NUMERO",
+   "city": ""
+  },
+  {
+   "contractId": 67,
+   "canceledAt": "2026-04-07T06:02:14.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": ""
+  },
+  {
+   "contractId": 177,
+   "canceledAt": "2026-01-31T06:59:56.000Z",
+   "motive": "Desistência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "BL",
+   "city": null
+  },
+  {
+   "contractId": 191,
+   "canceledAt": "2026-03-27T03:12:14.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": null,
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 72,
+   "canceledAt": "2026-05-11T06:41:59.000Z",
+   "motive": "",
+   "accessPoint": "AP3",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 26,
+   "canceledAt": "2026-03-08T11:03:13.000Z",
+   "motive": "Mudou de cidade",
+   "accessPoint": "AP1",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 162,
+   "canceledAt": "2025-09-23T06:58:58.000Z",
+   "motive": "Mudou de cidade",
+   "accessPoint": "",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 129,
+   "canceledAt": "2026-06-09T10:48:24.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": null,
+   "splitterTitle": "",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 29,
+   "canceledAt": "2025-09-06T02:54:31.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": "AP3",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 14,
+   "canceledAt": "2026-02-11T06:53:57.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP 2",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 84,
+   "canceledAt": "2026-04-01T04:11:11.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 208,
+   "canceledAt": "2026-01-02T04:10:59.000Z",
+   "motive": "",
+   "accessPoint": "AP1",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": ""
+  },
+  {
+   "contractId": 200,
+   "canceledAt": "2026-06-15T07:01:41.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": null,
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 50,
+   "canceledAt": "2026-04-30T04:20:25.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "",
+   "splitterTitle": "SEM NUMERO",
+   "city": ""
+  },
+  {
+   "contractId": 49,
+   "canceledAt": "2025-12-24T06:13:34.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": null,
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 108,
+   "canceledAt": "2026-04-15T07:09:29.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP3",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 118,
+   "canceledAt": "2026-04-09T04:10:40.000Z",
+   "motive": "Mudou de cidade",
+   "accessPoint": "AP1",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 169,
+   "canceledAt": "2025-12-22T10:59:55.000Z",
+   "motive": "",
+   "accessPoint": "AP 2",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 133,
+   "canceledAt": "2026-02-21T03:17:57.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "",
+   "splitterTitle": "BL",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 147,
+   "canceledAt": "2026-03-24T10:58:14.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "AP 2",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 75,
+   "canceledAt": "2026-02-11T09:58:52.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "AP1",
+   "splitterTitle": "BL",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 148,
+   "canceledAt": "2026-05-03T11:02:48.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "AP3",
+   "splitterTitle": "CNA-3-14",
+   "city": ""
+  },
+  {
+   "contractId": 26,
+   "canceledAt": "2025-12-21T07:59:43.000Z",
+   "motive": "Desistência",
+   "accessPoint": "",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 33,
+   "canceledAt": "2025-10-29T10:09:17.000Z",
+   "motive": null,
+   "accessPoint": "AP 2",
+   "splitterTitle": "SEM NUMERO",
+   "city": null
+  },
+  {
+   "contractId": 69,
+   "canceledAt": "2026-01-19T09:26:28.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 226,
+   "canceledAt": "2025-09-26T11:07:39.000Z",
+   "motive": null,
+   "accessPoint": "AP 2",
+   "splitterTitle": "SEM NUMERO",
+   "city": null
+  },
+  {
+   "contractId": 255,
+   "canceledAt": "2026-04-16T05:32:02.000Z",
+   "motive": "Falta de contato",
+   "accessPoint": "AP1",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 169,
+   "canceledAt": "2025-12-18T10:34:39.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "AP1",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 207,
+   "canceledAt": "2025-10-08T04:33:42.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP 2",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 245,
+   "canceledAt": "2026-05-16T07:34:26.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP1",
+   "splitterTitle": "BL",
+   "city": ""
+  },
+  {
+   "contractId": 255,
+   "canceledAt": "2026-04-10T07:26:00.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 17,
+   "canceledAt": "2026-03-07T08:51:23.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 211,
+   "canceledAt": "2026-01-07T07:16:33.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP3",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 114,
+   "canceledAt": "2026-06-03T06:15:08.000Z",
+   "motive": "Desistência",
+   "accessPoint": null,
+   "splitterTitle": "BL",
+   "city": ""
+  },
+  {
+   "contractId": null,
+   "canceledAt": "2026-02-26T07:58:31.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP3",
+   "splitterTitle": "BL",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 208,
+   "canceledAt": "2026-01-08T07:02:33.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": null,
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": ""
+  },
+  {
+   "contractId": 103,
+   "canceledAt": "2026-01-19T10:59:57.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": null,
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 82,
+   "canceledAt": "2026-02-06T10:40:29.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "AP 2",
+   "splitterTitle": "BL",
+   "city": null
+  },
+  {
+   "contractId": 81,
+   "canceledAt": "2026-01-06T03:01:05.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "AP1",
+   "splitterTitle": "CNA-3-14",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 133,
+   "canceledAt": "2026-01-20T11:48:41.000Z",
+   "motive": "Outro",
+   "accessPoint": "",
+   "splitterTitle": "",
+   "city": null
+  },
+  {
+   "contractId": 159,
+   "canceledAt": "2026-04-27T11:55:06.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP3",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": null
+  },
+  {
+   "contractId": 252,
+   "canceledAt": "2026-03-14T04:01:29.000Z",
+   "motive": "Mudou de cidade",
+   "accessPoint": null,
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": null
+  },
+  {
+   "contractId": 240,
+   "canceledAt": "2025-09-21T11:57:12.000Z",
+   "motive": null,
+   "accessPoint": "",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 7,
+   "canceledAt": "2026-02-07T05:08:56.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP 2",
+   "splitterTitle": "",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 50,
+   "canceledAt": "2025-12-25T03:23:10.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "AP 2",
+   "splitterTitle": "",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 209,
+   "canceledAt": "2026-05-03T08:19:55.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": null,
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 92,
+   "canceledAt": "2025-10-16T05:10:03.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "",
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 84,
+   "canceledAt": "2025-10-25T07:25:24.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP1",
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 111,
+   "canceledAt": "2025-10-31T07:52:54.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "AP1",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 104,
+   "canceledAt": "2026-01-24T03:22:53.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": null,
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 62,
+   "canceledAt": "2026-06-13T05:13:45.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "AP3",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 216,
+   "canceledAt": "2026-02-20T11:11:28.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": null,
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 136,
+   "canceledAt": "2026-03-21T11:59:19.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP1",
+   "splitterTitle": "COND. X – 5°",
+   "city": ""
+  },
+  {
+   "contractId": 132,
+   "canceledAt": "2026-04-09T10:34:42.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "AP1",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 147,
+   "canceledAt": "2026-03-18T11:12:59.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 231,
+   "canceledAt": "2026-03-09T11:10:58.000Z",
+   "motive": "Desistência",
+   "accessPoint": "",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": ""
+  },
+  {
+   "contractId": 229,
+   "canceledAt": "2025-11-17T08:03:16.000Z",
+   "motive": null,
+   "accessPoint": "AP3",
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 118,
+   "canceledAt": "2025-11-10T10:56:50.000Z",
+   "motive": null,
+   "accessPoint": "AP1",
+   "splitterTitle": "BL",
+   "city": null
+  },
+  {
+   "contractId": 140,
+   "canceledAt": "2025-12-29T09:18:59.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 193,
+   "canceledAt": "2026-01-03T06:01:29.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 156,
+   "canceledAt": "2026-04-02T08:06:21.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP1",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": null
+  },
+  {
+   "contractId": 139,
+   "canceledAt": "2025-10-23T09:22:02.000Z",
+   "motive": "Desistência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 37,
+   "canceledAt": "2026-06-14T11:07:25.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "AP1",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": ""
+  },
+  {
+   "contractId": 243,
+   "canceledAt": "2026-01-24T04:01:58.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": null,
+   "splitterTitle": "",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 116,
+   "canceledAt": "2025-12-28T10:58:17.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 229,
+   "canceledAt": "2026-06-23T04:32:35.000Z",
+   "motive": null,
+   "accessPoint": "AP3",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 95,
+   "canceledAt": "2025-09-09T10:37:31.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 126,
+   "canceledAt": "2026-03-07T07:22:40.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": null
+  },
+  {
+   "contractId": 139,
+   "canceledAt": "2026-06-24T09:12:26.000Z",
+   "motive": "",
+   "accessPoint": "AP 2",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 25,
+   "canceledAt": "2025-10-24T04:51:08.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "AP 2",
+   "splitterTitle": "",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 30,
+   "canceledAt": "2026-03-18T06:47:11.000Z",
+   "motive": "",
+   "accessPoint": "AP1",
+   "splitterTitle": "BL",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 230,
+   "canceledAt": "2025-11-06T05:50:41.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "AP1",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 189,
+   "canceledAt": "2026-01-15T10:01:51.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "AP 2",
+   "splitterTitle": "",
+   "city": ""
+  },
+  {
+   "contractId": 91,
+   "canceledAt": "2025-10-21T06:08:21.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": null,
+   "splitterTitle": "BL",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 195,
+   "canceledAt": "2025-09-08T09:55:51.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP3",
+   "splitterTitle": "SEM NUMERO",
+   "city": ""
+  },
+  {
+   "contractId": null,
+   "canceledAt": "2026-04-17T10:55:56.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP1",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": ""
+  },
+  {
+   "contractId": 232,
+   "canceledAt": "2026-05-19T08:54:55.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": null,
+   "splitterTitle": "BL",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 133,
+   "canceledAt": "2025-11-30T08:30:47.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP1",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": ""
+  },
+  {
+   "contractId": 136,
+   "canceledAt": "2026-04-22T02:59:39.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": null,
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": null
+  },
+  {
+   "contractId": 254,
+   "canceledAt": "2025-11-02T11:40:00.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "AP1",
+   "splitterTitle": "",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 258,
+   "canceledAt": "2025-12-22T07:42:53.000Z",
+   "motive": null,
+   "accessPoint": null,
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 77,
+   "canceledAt": "2025-12-04T07:00:18.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": ""
+  },
+  {
+   "contractId": 135,
+   "canceledAt": "2026-02-12T07:48:12.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "AP 2",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": null
+  },
+  {
+   "contractId": 27,
+   "canceledAt": "2025-09-20T09:30:45.000Z",
+   "motive": "",
+   "accessPoint": "",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 117,
+   "canceledAt": "2025-11-22T05:21:07.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "AP1",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": null
+  },
+  {
+   "contractId": 71,
+   "canceledAt": "2026-04-21T05:48:36.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "",
+   "splitterTitle": "",
+   "city": null
+  },
+  {
+   "contractId": 260,
+   "canceledAt": "2026-02-17T10:14:48.000Z",
+   "motive": null,
+   "accessPoint": "AP3",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": ""
+  },
+  {
+   "contractId": 83,
+   "canceledAt": "2025-10-24T10:10:49.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "AP 2",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 9,
+   "canceledAt": "2025-12-12T06:31:35.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP3",
+   "splitterTitle": "BL",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 12,
+   "canceledAt": "2026-06-13T08:37:07.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP3",
+   "splitterTitle": "BL",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 3,
+   "canceledAt": "2026-05-21T11:16:29.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": null,
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": null
+  },
+  {
+   "contractId": 33,
+   "canceledAt": "2026-05-25T10:27:00.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": ""
+  },
+  {
+   "contractId": 202,
+   "canceledAt": "2025-10-13T11:00:44.000Z",
+   "motive": "Outro",
+   "accessPoint": null,
+   "splitterTitle": "COND. X – 5°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 118,
+   "canceledAt": "2026-02-24T04:34:19.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP1",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 254,
+   "canceledAt": "2025-11-06T10:04:52.000Z",
+   "motive": "Desistência",
+   "accessPoint": null,
+   "splitterTitle": "",
+   "city": null
+  },
+  {
+   "contractId": 164,
+   "canceledAt": "2025-12-08T11:40:29.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP3",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 204,
+   "canceledAt": "2026-06-17T03:40:36.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "AP3",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": ""
+  },
+  {
+   "contractId": 214,
+   "canceledAt": "2026-04-23T08:26:05.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 22,
+   "canceledAt": "2026-02-16T07:45:12.000Z",
+   "motive": null,
+   "accessPoint": "",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 33,
+   "canceledAt": "2026-02-16T05:50:23.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": ""
+  },
+  {
+   "contractId": 18,
+   "canceledAt": "2026-02-04T07:38:10.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": null,
+   "splitterTitle": "SEM NUMERO",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 211,
+   "canceledAt": "2025-09-29T05:35:56.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": null
+  },
+  {
+   "contractId": 13,
+   "canceledAt": "2026-02-15T06:23:07.000Z",
+   "motive": "",
+   "accessPoint": null,
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": ""
+  },
+  {
+   "contractId": 162,
+   "canceledAt": "2025-10-22T03:12:41.000Z",
+   "motive": "",
+   "accessPoint": "AP3",
+   "splitterTitle": "COND. X – 5°",
+   "city": null
+  },
+  {
+   "contractId": 221,
+   "canceledAt": "2026-05-10T03:37:32.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "",
+   "splitterTitle": "CNA-3-14",
+   "city": null
+  },
+  {
+   "contractId": 213,
+   "canceledAt": "2025-09-13T03:49:06.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": "AP3",
+   "splitterTitle": "CNA-3-14",
+   "city": ""
+  },
+  {
+   "contractId": 239,
+   "canceledAt": "2025-09-14T11:08:07.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "AP3",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": ""
+  },
+  {
+   "contractId": 18,
+   "canceledAt": "2026-04-16T03:40:49.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "AP3",
+   "splitterTitle": "BL",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 140,
+   "canceledAt": "2025-10-18T07:47:34.000Z",
+   "motive": null,
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 258,
+   "canceledAt": "2025-09-04T04:28:56.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 185,
+   "canceledAt": "2026-01-14T03:23:54.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "AP3",
+   "splitterTitle": "",
+   "city": null
+  },
+  {
+   "contractId": 139,
+   "canceledAt": "2026-02-01T09:51:03.000Z",
+   "motive": "Desistência",
+   "accessPoint": "",
+   "splitterTitle": "",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 73,
+   "canceledAt": "2026-01-06T11:52:50.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": null,
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": ""
+  },
+  {
+   "contractId": 190,
+   "canceledAt": "2025-12-27T05:34:31.000Z",
+   "motive": "",
+   "accessPoint": "AP 2",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": null
+  },
+  {
+   "contractId": 201,
+   "canceledAt": "2026-03-31T09:38:48.000Z",
+   "motive": "Outro",
+   "accessPoint": "",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": null
+  },
+  {
+   "contractId": 169,
+   "canceledAt": "2026-01-29T06:26:38.000Z",
+   "motive": "",
+   "accessPoint": "AP 2",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": null
+  },
+  {
+   "contractId": null,
+   "canceledAt": "2025-10-28T09:10:32.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": null,
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 21,
+   "canceledAt": "2026-04-26T03:22:45.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "",
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 240,
+   "canceledAt": "2026-02-13T08:41:27.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP3",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": ""
+  },
+  {
+   "contractId": 76,
+   "canceledAt": "2026-05-12T08:50:45.000Z",
+   "motive": "Falta de contato",
+   "accessPoint": "AP3",
+   "splitterTitle": "BL",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 3,
+   "canceledAt": "2026-01-28T04:59:55.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": "AP 2",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 103,
+   "canceledAt": "2026-02-04T09:45:42.000Z",
+   "motive": "Outro",
+   "accessPoint": null,
+   "splitterTitle": "COND. X – 5°",
+   "city": null
+  },
+  {
+   "contractId": 217,
+   "canceledAt": "2026-05-01T08:21:03.000Z",
+   "motive": "",
+   "accessPoint": "AP1",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": null
+  },
+  {
+   "contractId": 101,
+   "canceledAt": "2026-01-14T03:49:12.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": ""
+  },
+  {
+   "contractId": 59,
+   "canceledAt": "2026-04-26T09:36:00.000Z",
+   "motive": "Falta de contato",
+   "accessPoint": "AP 2",
+   "splitterTitle": "COND. X – 5°",
+   "city": null
+  },
+  {
+   "contractId": 127,
+   "canceledAt": "2026-06-08T09:26:05.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "",
+   "splitterTitle": "CNA-3-14",
+   "city": ""
+  },
+  {
+   "contractId": 8,
+   "canceledAt": "2025-11-17T06:57:17.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": ""
+  },
+  {
+   "contractId": 91,
+   "canceledAt": "2025-11-16T05:55:59.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "BL",
+   "city": null
+  },
+  {
+   "contractId": 253,
+   "canceledAt": "2026-01-08T07:08:24.000Z",
+   "motive": "Desistência",
+   "accessPoint": "",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": null
+  },
+  {
+   "contractId": 117,
+   "canceledAt": "2025-10-24T05:04:18.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": null,
+   "splitterTitle": "COND. X – 5°",
+   "city": ""
+  },
+  {
+   "contractId": 224,
+   "canceledAt": "2025-10-29T11:06:38.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP3",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 23,
+   "canceledAt": "2026-02-13T09:18:07.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "",
+   "splitterTitle": "",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 27,
+   "canceledAt": "2026-06-25T04:32:46.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "AP1",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": ""
+  },
+  {
+   "contractId": 234,
+   "canceledAt": "2026-03-04T07:06:46.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP3",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 238,
+   "canceledAt": "2026-01-24T10:07:28.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": "AP3",
+   "splitterTitle": "",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 153,
+   "canceledAt": "2026-06-19T11:05:13.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP3",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 55,
+   "canceledAt": "2026-06-15T09:01:04.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP 2",
+   "splitterTitle": "BL",
+   "city": ""
+  },
+  {
+   "contractId": 39,
+   "canceledAt": "2026-02-20T09:24:36.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "AP1",
+   "splitterTitle": "CNA-3-14",
+   "city": ""
+  },
+  {
+   "contractId": 85,
+   "canceledAt": "2025-12-05T10:35:40.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": null,
+   "splitterTitle": "SEM NUMERO",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 148,
+   "canceledAt": "2026-04-06T11:04:26.000Z",
+   "motive": "",
+   "accessPoint": "AP3",
+   "splitterTitle": "CNA-3-14",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 42,
+   "canceledAt": "2026-02-13T06:33:59.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": null,
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": null
+  },
+  {
+   "contractId": 257,
+   "canceledAt": "2026-03-19T04:57:14.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": null
+  },
+  {
+   "contractId": 42,
+   "canceledAt": "2025-09-18T06:20:05.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 114,
+   "canceledAt": "2026-04-21T04:08:15.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": null,
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": ""
+  },
+  {
+   "contractId": 157,
+   "canceledAt": "2026-06-05T05:29:10.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": ""
+  },
+  {
+   "contractId": 164,
+   "canceledAt": "2025-09-12T11:29:58.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": null,
+   "splitterTitle": "COND. X – 5°",
+   "city": ""
+  },
+  {
+   "contractId": 104,
+   "canceledAt": "2026-03-11T03:31:41.000Z",
+   "motive": "Desistência",
+   "accessPoint": "",
+   "splitterTitle": "",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 116,
+   "canceledAt": "2026-04-14T02:56:22.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "AP 2",
+   "splitterTitle": "CNA-3-14",
+   "city": null
+  },
+  {
+   "contractId": 120,
+   "canceledAt": "2025-09-10T06:00:07.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "",
+   "splitterTitle": "COND. X – 5°",
+   "city": null
+  },
+  {
+   "contractId": 144,
+   "canceledAt": "2026-02-27T04:11:08.000Z",
+   "motive": "Desistência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": ""
+  },
+  {
+   "contractId": 204,
+   "canceledAt": "2025-12-18T04:12:43.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "AP3",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": null
+  },
+  {
+   "contractId": 207,
+   "canceledAt": "2026-05-30T10:51:57.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": null,
+   "splitterTitle": "SEM NUMERO",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 93,
+   "canceledAt": "2026-06-11T09:13:06.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "AP1",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": ""
+  },
+  {
+   "contractId": 111,
+   "canceledAt": "2026-04-02T06:03:03.000Z",
+   "motive": null,
+   "accessPoint": null,
+   "splitterTitle": "CNA-3-14",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 154,
+   "canceledAt": "2026-05-12T03:53:12.000Z",
+   "motive": "Não atendemos",
+   "accessPoint": "",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": null
+  },
+  {
+   "contractId": 127,
+   "canceledAt": "2026-06-19T11:36:25.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": "AP 2",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": ""
+  },
+  {
+   "contractId": 158,
+   "canceledAt": "2025-11-08T10:08:32.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": null,
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": null,
+   "canceledAt": "2026-03-20T08:46:23.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP1",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 109,
+   "canceledAt": "2026-03-17T04:08:26.000Z",
+   "motive": "Mudou de cidade",
+   "accessPoint": "AP1",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": ""
+  },
+  {
+   "contractId": 77,
+   "canceledAt": "2025-10-07T05:35:44.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": null,
+   "splitterTitle": "CNA-3-14",
+   "city": ""
+  },
+  {
+   "contractId": 4,
+   "canceledAt": "2026-04-07T08:11:44.000Z",
+   "motive": "Contrato DUPLICADO",
+   "accessPoint": "AP1",
+   "splitterTitle": "BL",
+   "city": ""
+  },
+  {
+   "contractId": 53,
+   "canceledAt": "2025-11-13T06:43:04.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP3",
+   "splitterTitle": "BL",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 82,
+   "canceledAt": "2026-01-19T04:58:15.000Z",
+   "motive": "Inviabilidade técnica",
+   "accessPoint": "AP1",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 179,
+   "canceledAt": "2025-12-21T10:23:50.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "AP3",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 88,
+   "canceledAt": "2025-11-14T11:48:19.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP1",
+   "splitterTitle": "BL",
+   "city": null
+  },
+  {
+   "contractId": 219,
+   "canceledAt": "2025-12-25T05:50:07.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "AP1",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 174,
+   "canceledAt": "2025-12-28T04:17:38.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": null,
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 36,
+   "canceledAt": "2025-10-17T05:28:15.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "AP 2",
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "city": ""
+  },
+  {
+   "contractId": 105,
+   "canceledAt": "2025-11-21T10:15:00.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 152,
+   "canceledAt": "2026-04-23T05:53:37.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP 2",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 72,
+   "canceledAt": "2026-05-10T09:09:49.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": null
+  },
+  {
+   "contractId": 141,
+   "canceledAt": "2026-01-30T03:11:42.000Z",
+   "motive": "Outra Operadora",
+   "accessPoint": "",
+   "splitterTitle": "CNA-3-14",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 216,
+   "canceledAt": "2026-06-26T11:37:37.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "AP 2",
+   "splitterTitle": "COND. X – 5°",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 114,
+   "canceledAt": "2026-05-21T05:04:41.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "AP1",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 204,
+   "canceledAt": "2026-05-11T05:48:19.000Z",
+   "motive": "Outro",
+   "accessPoint": "AP1",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": ""
+  },
+  {
+   "contractId": 75,
+   "canceledAt": "2026-05-01T05:12:22.000Z",
+   "motive": "CPF com pendência",
+   "accessPoint": "AP1",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": null
+  },
+  {
+   "contractId": 34,
+   "canceledAt": "2025-12-07T06:40:34.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": null,
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": null
+  },
+  {
+   "contractId": 93,
+   "canceledAt": "2026-04-23T11:02:17.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 77,
+   "canceledAt": "2026-02-28T08:36:55.000Z",
+   "motive": "Venda em lote",
+   "accessPoint": "AP 2",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": ""
+  },
+  {
+   "contractId": 94,
+   "canceledAt": "2025-11-04T05:00:58.000Z",
+   "motive": "Foi para a concorrência",
+   "accessPoint": "AP 2",
+   "splitterTitle": "SEM NUMERO",
+   "city": "Porto Alegre"
+  },
+  {
+   "contractId": 177,
+   "canceledAt": "2025-09-23T04:40:31.000Z",
+   "motive": "Inadimplência",
+   "accessPoint": "",
+   "splitterTitle": "POA-X 10/4 COND. Sol Nascente - T°",
+   "city": null
+  },
+  {
+   "contractId": 15,
+   "canceledAt": "2025-12-09T03:20:24.000Z",
+   "motive": "pendência financeira",
+   "accessPoint": "AP3",
+   "splitterTitle": "RES.Aurora APTO 4",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 105,
+   "canceledAt": "2026-02-02T11:02:45.000Z",
+   "motive": "Mudança de endereço",
+   "accessPoint": "AP3",
+   "splitterTitle": "BL",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 148,
+   "canceledAt": "2026-01-19T06:49:52.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "AP3",
+   "splitterTitle": "  Rua 7 / 12-3",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 130,
+   "canceledAt": "2026-03-14T08:27:33.000Z",
+   "motive": "",
+   "accessPoint": "AP3",
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 35,
+   "canceledAt": "2025-11-06T06:11:55.000Z",
+   "motive": "Falta de pagamento",
+   "accessPoint": "AP 2",
+   "splitterTitle": "",
+   "city": "Canoas"
+  },
+  {
+   "contractId": 112,
+   "canceledAt": "2026-06-17T11:09:43.000Z",
+   "motive": "Motivo Técnico",
+   "accessPoint": null,
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": null
+  },
+  {
+   "contractId": 105,
+   "canceledAt": "2026-01-14T10:16:56.000Z",
+   "motive": "Insatisfação com os Serviços",
+   "accessPoint": "",
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "city": null
+  }
+ ],
+ "eventos": [
+  {
+   "splitterTitle": "BL",
+   "openedAt": "2026-03-04T12:00:00.000Z"
+  },
+  {
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "openedAt": "2025-12-15T12:00:00.000Z"
+  },
+  {
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "openedAt": "2025-10-12T12:00:00.000Z"
+  },
+  {
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "openedAt": "2025-09-29T12:00:00.000Z"
+  },
+  {
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "openedAt": "2026-06-21T12:00:00.000Z"
+  },
+  {
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "openedAt": "2026-02-20T12:00:00.000Z"
+  },
+  {
+   "splitterTitle": "  Rua 7 / 12-3",
+   "openedAt": "2026-04-17T12:00:00.000Z"
+  },
+  {
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "openedAt": "2025-12-11T12:00:00.000Z"
+  },
+  {
+   "splitterTitle": "  Rua 7 / 12-3",
+   "openedAt": "2025-12-22T12:00:00.000Z"
+  },
+  {
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "openedAt": "2026-01-02T12:00:00.000Z"
+  },
+  {
+   "splitterTitle": "ED. Central BLOCO b2 - 12° ",
+   "openedAt": "2026-04-05T12:00:00.000Z"
+  },
+  {
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "openedAt": "2025-12-20T12:00:00.000Z"
+  }
+ ],
+ "eventAt": "2025-12-12T12:00:00.000Z",
+ "resumo": {
+  "total": 216,
+  "totalsByCategory": {
+   "rede": 37,
+   "tecnico": 18,
+   "financeiro": 32,
+   "pre_instalacao": 29,
+   "mudanca": 34,
+   "operacional": 31,
+   "outros": 35
+  },
+  "byAccessPoint": [
+   {
+    "key": "(sem AP)",
+    "total": 88,
+    "rede": 13,
+    "tecnico": 8,
+    "financeiro": 16,
+    "pre_instalacao": 11,
+    "mudanca": 12,
+    "operacional": 16,
+    "outros": 12
+   },
+   {
+    "key": "AP3",
+    "total": 42,
+    "rede": 11,
+    "tecnico": 2,
+    "financeiro": 4,
+    "pre_instalacao": 6,
+    "mudanca": 7,
+    "operacional": 4,
+    "outros": 8
+   },
+   {
+    "key": "AP 2",
+    "total": 42,
+    "rede": 8,
+    "tecnico": 4,
+    "financeiro": 7,
+    "pre_instalacao": 8,
+    "mudanca": 3,
+    "operacional": 4,
+    "outros": 8
+   },
+   {
+    "key": "AP1",
+    "total": 44,
+    "rede": 5,
+    "tecnico": 4,
+    "financeiro": 5,
+    "pre_instalacao": 4,
+    "mudanca": 12,
+    "operacional": 7,
+    "outros": 7
+   }
+  ],
+  "bySplitter": [
+   {
+    "key": "BL",
+    "total": 25,
+    "rede": 5,
+    "tecnico": 3,
+    "financeiro": 3,
+    "pre_instalacao": 3,
+    "mudanca": 5,
+    "operacional": 2,
+    "outros": 4,
+    "slot": null,
+    "pon": null,
+    "accessPoint": "AP1",
+    "tipoLocal": "UNIDADE",
+    "nomeCondominio": null
+   },
+   {
+    "key": "CNA-3-14",
+    "total": 21,
+    "rede": 5,
+    "tecnico": 2,
+    "financeiro": 2,
+    "pre_instalacao": 4,
+    "mudanca": 4,
+    "operacional": 2,
+    "outros": 2,
+    "slot": 3,
+    "pon": 14,
+    "accessPoint": "AP1",
+    "tipoLocal": "UNIDADE",
+    "nomeCondominio": null
+   },
+   {
+    "key": "POA-X 10/4 COND. Sol Nascente - T°",
+    "total": 16,
+    "rede": 5,
+    "tecnico": 0,
+    "financeiro": 0,
+    "pre_instalacao": 1,
+    "mudanca": 1,
+    "operacional": 5,
+    "outros": 4,
+    "slot": null,
+    "pon": null,
+    "accessPoint": "AP1",
+    "tipoLocal": "CONDOMÍNIO",
+    "nomeCondominio": "Sol Nascente - T°"
+   },
+   {
+    "key": "COND. X – 5°",
+    "total": 19,
+    "rede": 4,
+    "tecnico": 3,
+    "financeiro": 2,
+    "pre_instalacao": 1,
+    "mudanca": 4,
+    "operacional": 2,
+    "outros": 3,
+    "slot": null,
+    "pon": null,
+    "accessPoint": "AP3",
+    "tipoLocal": "CONDOMÍNIO",
+    "nomeCondominio": "X – 5°"
+   },
+   {
+    "key": "SLE-C-1307-1-2/3",
+    "total": 19,
+    "rede": 4,
+    "tecnico": 2,
+    "financeiro": 3,
+    "pre_instalacao": 3,
+    "mudanca": 0,
+    "operacional": 3,
+    "outros": 4,
+    "slot": 1,
+    "pon": 2,
+    "accessPoint": null,
+    "tipoLocal": "UNIDADE",
+    "nomeCondominio": null
+   },
+   {
+    "key": "cond.Lago - ALÇ° - 2°",
+    "total": 14,
+    "rede": 4,
+    "tecnico": 1,
+    "financeiro": 2,
+    "pre_instalacao": 0,
+    "mudanca": 1,
+    "operacional": 3,
+    "outros": 3,
+    "slot": null,
+    "pon": null,
+    "accessPoint": "AP 2",
+    "tipoLocal": "CONDOMÍNIO",
+    "nomeCondominio": "Lago - ALÇ° - 2°"
+   },
+   {
+    "key": "SEM NUMERO",
+    "total": 20,
+    "rede": 3,
+    "tecnico": 0,
+    "financeiro": 3,
+    "pre_instalacao": 3,
+    "mudanca": 7,
+    "operacional": 3,
+    "outros": 1,
+    "slot": null,
+    "pon": null,
+    "accessPoint": "AP1",
+    "tipoLocal": "UNIDADE",
+    "nomeCondominio": null
+   },
+   {
+    "key": "RES. DAS FLORES BL A - 3°",
+    "total": 18,
+    "rede": 2,
+    "tecnico": 2,
+    "financeiro": 4,
+    "pre_instalacao": 4,
+    "mudanca": 2,
+    "operacional": 1,
+    "outros": 3,
+    "slot": null,
+    "pon": null,
+    "accessPoint": "AP1",
+    "tipoLocal": "CONDOMÍNIO",
+    "nomeCondominio": "DAS FLORES BL A - 3°"
+   },
+   {
+    "key": "Rua 7 / 12-3",
+    "total": 19,
+    "rede": 1,
+    "tecnico": 0,
+    "financeiro": 5,
+    "pre_instalacao": 4,
+    "mudanca": 4,
+    "operacional": 2,
+    "outros": 3,
+    "slot": null,
+    "pon": null,
+    "accessPoint": null,
+    "tipoLocal": "UNIDADE",
+    "nomeCondominio": null
+   },
+   {
+    "key": "ED. Central BLOCO b2 - 12°",
+    "total": 18,
+    "rede": 1,
+    "tecnico": 2,
+    "financeiro": 1,
+    "pre_instalacao": 3,
+    "mudanca": 2,
+    "operacional": 4,
+    "outros": 5,
+    "slot": 2,
+    "pon": 12,
+    "accessPoint": "AP 2",
+    "tipoLocal": "CONDOMÍNIO",
+    "nomeCondominio": "Central BLOCO b2 - 12°"
+   },
+   {
+    "key": "RES.Aurora APTO 4",
+    "total": 11,
+    "rede": 1,
+    "tecnico": 1,
+    "financeiro": 3,
+    "pre_instalacao": 2,
+    "mudanca": 3,
+    "operacional": 1,
+    "outros": 0,
+    "slot": null,
+    "pon": null,
+    "accessPoint": null,
+    "tipoLocal": "CONDOMÍNIO",
+    "nomeCondominio": "Aurora APTO 4"
+   }
+  ],
+  "churnBySplitterFull": [
+   {
+    "key": "BL",
+    "total": 25,
+    "rede": 5,
+    "tecnico": 3,
+    "financeiro": 3,
+    "pre_instalacao": 3,
+    "mudanca": 5,
+    "operacional": 2,
+    "outros": 4
+   },
+   {
+    "key": "CNA-3-14",
+    "total": 21,
+    "rede": 5,
+    "tecnico": 2,
+    "financeiro": 2,
+    "pre_instalacao": 4,
+    "mudanca": 4,
+    "operacional": 2,
+    "outros": 2
+   },
+   {
+    "key": "POA-X 10/4 COND. Sol Nascente - T°",
+    "total": 16,
+    "rede": 5,
+    "tecnico": 0,
+    "financeiro": 0,
+    "pre_instalacao": 1,
+    "mudanca": 1,
+    "operacional": 5,
+    "outros": 4
+   },
+   {
+    "key": "COND. X – 5°",
+    "total": 19,
+    "rede": 4,
+    "tecnico": 3,
+    "financeiro": 2,
+    "pre_instalacao": 1,
+    "mudanca": 4,
+    "operacional": 2,
+    "outros": 3
+   },
+   {
+    "key": "SLE-C-1307-1-2/3",
+    "total": 19,
+    "rede": 4,
+    "tecnico": 2,
+    "financeiro": 3,
+    "pre_instalacao": 3,
+    "mudanca": 0,
+    "operacional": 3,
+    "outros": 4
+   },
+   {
+    "key": "cond.Lago - ALÇ° - 2°",
+    "total": 14,
+    "rede": 4,
+    "tecnico": 1,
+    "financeiro": 2,
+    "pre_instalacao": 0,
+    "mudanca": 1,
+    "operacional": 3,
+    "outros": 3
+   },
+   {
+    "key": "SEM NUMERO",
+    "total": 20,
+    "rede": 3,
+    "tecnico": 0,
+    "financeiro": 3,
+    "pre_instalacao": 3,
+    "mudanca": 7,
+    "operacional": 3,
+    "outros": 1
+   },
+   {
+    "key": "RES. DAS FLORES BL A - 3°",
+    "total": 18,
+    "rede": 2,
+    "tecnico": 2,
+    "financeiro": 4,
+    "pre_instalacao": 4,
+    "mudanca": 2,
+    "operacional": 1,
+    "outros": 3
+   },
+   {
+    "key": "Rua 7 / 12-3",
+    "total": 19,
+    "rede": 1,
+    "tecnico": 0,
+    "financeiro": 5,
+    "pre_instalacao": 4,
+    "mudanca": 4,
+    "operacional": 2,
+    "outros": 3
+   },
+   {
+    "key": "ED. Central BLOCO b2 - 12°",
+    "total": 18,
+    "rede": 1,
+    "tecnico": 2,
+    "financeiro": 1,
+    "pre_instalacao": 3,
+    "mudanca": 2,
+    "operacional": 4,
+    "outros": 5
+   },
+   {
+    "key": "RES.Aurora APTO 4",
+    "total": 11,
+    "rede": 1,
+    "tecnico": 1,
+    "financeiro": 3,
+    "pre_instalacao": 2,
+    "mudanca": 3,
+    "operacional": 1,
+    "outros": 0
+   }
+  ],
+  "byCity": [
+   {
+    "key": "(sem cidade)",
+    "total": 104,
+    "rede": 15,
+    "tecnico": 10,
+    "financeiro": 12,
+    "pre_instalacao": 17,
+    "mudanca": 17,
+    "operacional": 19,
+    "outros": 14
+   },
+   {
+    "key": "Canoas",
+    "total": 60,
+    "rede": 11,
+    "tecnico": 5,
+    "financeiro": 7,
+    "pre_instalacao": 7,
+    "mudanca": 11,
+    "operacional": 6,
+    "outros": 13
+   },
+   {
+    "key": "Porto Alegre",
+    "total": 52,
+    "rede": 11,
+    "tecnico": 3,
+    "financeiro": 13,
+    "pre_instalacao": 5,
+    "mudanca": 6,
+    "operacional": 6,
+    "outros": 8
+   }
+  ],
+  "monthly": [
+   {
+    "key": "2025-09",
+    "total": 12,
+    "rede": 3,
+    "tecnico": 1,
+    "financeiro": 2,
+    "pre_instalacao": 2,
+    "mudanca": 2,
+    "operacional": 1,
+    "outros": 1
+   },
+   {
+    "key": "2025-10",
+    "total": 10,
+    "rede": 0,
+    "tecnico": 1,
+    "financeiro": 1,
+    "pre_instalacao": 2,
+    "mudanca": 3,
+    "operacional": 2,
+    "outros": 1
+   },
+   {
+    "key": "2025-11",
+    "total": 12,
+    "rede": 6,
+    "tecnico": 0,
+    "financeiro": 1,
+    "pre_instalacao": 0,
+    "mudanca": 2,
+    "operacional": 1,
+    "outros": 2
+   },
+   {
+    "key": "2025-12",
+    "total": 15,
+    "rede": 2,
+    "tecnico": 1,
+    "financeiro": 4,
+    "pre_instalacao": 1,
+    "mudanca": 3,
+    "operacional": 3,
+    "outros": 1
+   },
+   {
+    "key": "2026-01",
+    "total": 18,
+    "rede": 3,
+    "tecnico": 3,
+    "financeiro": 2,
+    "pre_instalacao": 3,
+    "mudanca": 3,
+    "operacional": 2,
+    "outros": 2
+   },
+   {
+    "key": "2026-02",
+    "total": 26,
+    "rede": 1,
+    "tecnico": 2,
+    "financeiro": 3,
+    "pre_instalacao": 4,
+    "mudanca": 3,
+    "operacional": 2,
+    "outros": 11
+   },
+   {
+    "key": "2026-03",
+    "total": 23,
+    "rede": 6,
+    "tecnico": 0,
+    "financeiro": 1,
+    "pre_instalacao": 4,
+    "mudanca": 5,
+    "operacional": 4,
+    "outros": 3
+   },
+   {
+    "key": "2026-04",
+    "total": 33,
+    "rede": 2,
+    "tecnico": 3,
+    "financeiro": 5,
+    "pre_instalacao": 6,
+    "mudanca": 7,
+    "operacional": 7,
+    "outros": 3
+   },
+   {
+    "key": "2026-05",
+    "total": 30,
+    "rede": 6,
+    "tecnico": 3,
+    "financeiro": 5,
+    "pre_instalacao": 4,
+    "mudanca": 2,
+    "operacional": 4,
+    "outros": 6
+   },
+   {
+    "key": "2026-06",
+    "total": 37,
+    "rede": 8,
+    "tecnico": 4,
+    "financeiro": 8,
+    "pre_instalacao": 3,
+    "mudanca": 4,
+    "operacional": 5,
+    "outros": 5
+   }
+  ],
+  "byTipoLocal": [
+   {
+    "key": "UNIDADE",
+    "total": 104,
+    "rede": 18,
+    "tecnico": 7,
+    "financeiro": 16,
+    "pre_instalacao": 17,
+    "mudanca": 20,
+    "operacional": 12,
+    "outros": 14
+   },
+   {
+    "key": "CONDOMÍNIO",
+    "total": 96,
+    "rede": 17,
+    "tecnico": 9,
+    "financeiro": 12,
+    "pre_instalacao": 11,
+    "mudanca": 13,
+    "operacional": 16,
+    "outros": 18
+   },
+   {
+    "key": "SEM_CLASSIFICACAO",
+    "total": 16,
+    "rede": 2,
+    "tecnico": 2,
+    "financeiro": 4,
+    "pre_instalacao": 1,
+    "mudanca": 1,
+    "operacional": 3,
+    "outros": 3
+   }
+  ],
+  "byCondominio": [
+   {
+    "key": "Sol Nascente - T°",
+    "total": 16,
+    "rede": 5,
+    "tecnico": 0,
+    "financeiro": 0,
+    "pre_instalacao": 1,
+    "mudanca": 1,
+    "operacional": 5,
+    "outros": 4,
+    "tipoLocal": "CONDOMÍNIO"
+   },
+   {
+    "key": "X – 5°",
+    "total": 19,
+    "rede": 4,
+    "tecnico": 3,
+    "financeiro": 2,
+    "pre_instalacao": 1,
+    "mudanca": 4,
+    "operacional": 2,
+    "outros": 3,
+    "tipoLocal": "CONDOMÍNIO"
+   },
+   {
+    "key": "Lago - ALÇ° - 2°",
+    "total": 14,
+    "rede": 4,
+    "tecnico": 1,
+    "financeiro": 2,
+    "pre_instalacao": 0,
+    "mudanca": 1,
+    "operacional": 3,
+    "outros": 3,
+    "tipoLocal": "CONDOMÍNIO"
+   },
+   {
+    "key": "DAS FLORES BL A - 3°",
+    "total": 18,
+    "rede": 2,
+    "tecnico": 2,
+    "financeiro": 4,
+    "pre_instalacao": 4,
+    "mudanca": 2,
+    "operacional": 1,
+    "outros": 3,
+    "tipoLocal": "CONDOMÍNIO"
+   },
+   {
+    "key": "Central BLOCO b2 - 12°",
+    "total": 18,
+    "rede": 1,
+    "tecnico": 2,
+    "financeiro": 1,
+    "pre_instalacao": 3,
+    "mudanca": 2,
+    "operacional": 4,
+    "outros": 5,
+    "tipoLocal": "CONDOMÍNIO"
+   },
+   {
+    "key": "Aurora APTO 4",
+    "total": 11,
+    "rede": 1,
+    "tecnico": 1,
+    "financeiro": 3,
+    "pre_instalacao": 2,
+    "mudanca": 3,
+    "operacional": 1,
+    "outros": 0,
+    "tipoLocal": "CONDOMÍNIO"
+   }
+  ],
+  "redeSubmotives": {
+   "insatisfacao": 5,
+   "concorrencia": 32,
+   "outros": 0
+  },
+  "concentration": {
+   "redeTotal": 37,
+   "totalAreas": 4,
+   "areasFor80pct": 3,
+   "top5Share": 100,
+   "cumulative": [
+    {
+     "key": "(sem AP)",
+     "rede": 13,
+     "cumPct": 35
+    },
+    {
+     "key": "AP3",
+     "rede": 11,
+     "cumPct": 65
+    },
+    {
+     "key": "AP 2",
+     "rede": 8,
+     "cumPct": 86
+    },
+    {
+     "key": "AP1",
+     "rede": 5,
+     "cumPct": 100
+    }
+   ]
+  },
+  "trend": {
+   "windowDays": 30,
+   "redeRecent": 8,
+   "redePrevious": 6,
+   "deltaPct": 33
+  }
+ },
+ "porSplitter": {
+  "total": 216,
+  "totalsByCategory": {
+   "rede": 37,
+   "tecnico": 18,
+   "financeiro": 32,
+   "pre_instalacao": 29,
+   "mudanca": 34,
+   "operacional": 31,
+   "outros": 35
+  },
+  "monthly": [
+   {
+    "key": "2025-09",
+    "total": 12,
+    "rede": 3,
+    "tecnico": 1,
+    "financeiro": 2,
+    "pre_instalacao": 2,
+    "mudanca": 2,
+    "operacional": 1,
+    "outros": 1
+   },
+   {
+    "key": "2025-10",
+    "total": 10,
+    "rede": 0,
+    "tecnico": 1,
+    "financeiro": 1,
+    "pre_instalacao": 2,
+    "mudanca": 3,
+    "operacional": 2,
+    "outros": 1
+   },
+   {
+    "key": "2025-11",
+    "total": 12,
+    "rede": 6,
+    "tecnico": 0,
+    "financeiro": 1,
+    "pre_instalacao": 0,
+    "mudanca": 2,
+    "operacional": 1,
+    "outros": 2
+   },
+   {
+    "key": "2025-12",
+    "total": 15,
+    "rede": 2,
+    "tecnico": 1,
+    "financeiro": 4,
+    "pre_instalacao": 1,
+    "mudanca": 3,
+    "operacional": 3,
+    "outros": 1
+   },
+   {
+    "key": "2026-01",
+    "total": 18,
+    "rede": 3,
+    "tecnico": 3,
+    "financeiro": 2,
+    "pre_instalacao": 3,
+    "mudanca": 3,
+    "operacional": 2,
+    "outros": 2
+   },
+   {
+    "key": "2026-02",
+    "total": 26,
+    "rede": 1,
+    "tecnico": 2,
+    "financeiro": 3,
+    "pre_instalacao": 4,
+    "mudanca": 3,
+    "operacional": 2,
+    "outros": 11
+   },
+   {
+    "key": "2026-03",
+    "total": 23,
+    "rede": 6,
+    "tecnico": 0,
+    "financeiro": 1,
+    "pre_instalacao": 4,
+    "mudanca": 5,
+    "operacional": 4,
+    "outros": 3
+   },
+   {
+    "key": "2026-04",
+    "total": 33,
+    "rede": 2,
+    "tecnico": 3,
+    "financeiro": 5,
+    "pre_instalacao": 6,
+    "mudanca": 7,
+    "operacional": 7,
+    "outros": 3
+   },
+   {
+    "key": "2026-05",
+    "total": 30,
+    "rede": 6,
+    "tecnico": 3,
+    "financeiro": 5,
+    "pre_instalacao": 4,
+    "mudanca": 2,
+    "operacional": 4,
+    "outros": 6
+   },
+   {
+    "key": "2026-06",
+    "total": 37,
+    "rede": 8,
+    "tecnico": 4,
+    "financeiro": 8,
+    "pre_instalacao": 3,
+    "mudanca": 4,
+    "operacional": 5,
+    "outros": 5
+   }
+  ],
+  "timeline": [
+   {
+    "canceledAt": "2026-06-29T11:20:29.000Z",
+    "category": "outros",
+    "city": "Canoas"
+   },
+   {
+    "canceledAt": "2026-06-27T03:45:07.000Z",
+    "category": "tecnico",
+    "city": "Canoas"
+   },
+   {
+    "canceledAt": "2026-06-26T11:37:37.000Z",
+    "category": "financeiro",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-06-25T04:32:46.000Z",
+    "category": "financeiro",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-24T09:12:26.000Z",
+    "category": "outros",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-06-23T11:55:27.000Z",
+    "category": "rede",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-23T10:07:26.000Z",
+    "category": "mudanca",
+    "city": "Canoas"
+   },
+   {
+    "canceledAt": "2026-06-23T09:56:32.000Z",
+    "category": "mudanca",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-23T07:10:25.000Z",
+    "category": "rede",
+    "city": "Canoas"
+   },
+   {
+    "canceledAt": "2026-06-23T04:32:35.000Z",
+    "category": "outros",
+    "city": "Canoas"
+   },
+   {
+    "canceledAt": "2026-06-19T11:36:25.000Z",
+    "category": "tecnico",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-19T11:05:13.000Z",
+    "category": "mudanca",
+    "city": "Canoas"
+   },
+   {
+    "canceledAt": "2026-06-19T07:53:29.000Z",
+    "category": "operacional",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-06-18T08:31:27.000Z",
+    "category": "rede",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-06-18T07:55:05.000Z",
+    "category": "operacional",
+    "city": "Canoas"
+   },
+   {
+    "canceledAt": "2026-06-17T11:09:43.000Z",
+    "category": "tecnico",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-17T03:40:36.000Z",
+    "category": "operacional",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-16T11:32:25.000Z",
+    "category": "outros",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-16T10:26:42.000Z",
+    "category": "pre_instalacao",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-06-15T09:01:04.000Z",
+    "category": "financeiro",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-15T07:01:41.000Z",
+    "category": "rede",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-06-15T05:34:06.000Z",
+    "category": "financeiro",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-06-14T11:07:25.000Z",
+    "category": "operacional",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-14T06:17:04.000Z",
+    "category": "outros",
+    "city": "Canoas"
+   },
+   {
+    "canceledAt": "2026-06-13T08:37:07.000Z",
+    "category": "rede",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-06-13T05:13:45.000Z",
+    "category": "financeiro",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-06-11T09:13:06.000Z",
+    "category": "rede",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-11T07:47:32.000Z",
+    "category": "financeiro",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-06-09T11:12:06.000Z",
+    "category": "pre_instalacao",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-09T10:48:24.000Z",
+    "category": "financeiro",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-06-09T05:20:07.000Z",
+    "category": "tecnico",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-06T02:54:41.000Z",
+    "category": "financeiro",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-06-05T05:29:10.000Z",
+    "category": "operacional",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-04T05:35:11.000Z",
+    "category": "rede",
+    "city": "Canoas"
+   },
+   {
+    "canceledAt": "2026-06-03T06:15:08.000Z",
+    "category": "pre_instalacao",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-02T08:41:57.000Z",
+    "category": "rede",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-06-02T06:11:22.000Z",
+    "category": "mudanca",
+    "city": "Canoas"
+   },
+   {
+    "canceledAt": "2026-05-31T11:40:14.000Z",
+    "category": "pre_instalacao",
+    "city": "Canoas"
+   },
+   {
+    "canceledAt": "2026-05-31T03:29:06.000Z",
+    "category": "outros",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-05-30T10:51:57.000Z",
+    "category": "financeiro",
+    "city": "Canoas"
+   },
+   {
+    "canceledAt": "2026-05-30T04:18:41.000Z",
+    "category": "tecnico",
+    "city": "Canoas"
+   },
+   {
+    "canceledAt": "2026-05-29T04:56:22.000Z",
+    "category": "rede",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-05-29T03:21:53.000Z",
+    "category": "rede",
+    "city": "Canoas"
+   },
+   {
+    "canceledAt": "2026-05-26T06:28:53.000Z",
+    "category": "financeiro",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-05-25T10:27:00.000Z",
+    "category": "operacional",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-05-25T03:41:15.000Z",
+    "category": "operacional",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-05-22T07:59:02.000Z",
+    "category": "tecnico",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-05-21T11:16:29.000Z",
+    "category": "financeiro",
+    "city": null
+   },
+   {
+    "canceledAt": "2026-05-20T07:30:49.000Z",
+    "category": "operacional",
+    "city": "Porto Alegre"
+   },
+   {
+    "canceledAt": "2026-05-19T08:54:55.000Z",
+    "category": "rede",
+    "city": "Porto Alegre"
+   }
+  ],
+  "postEvent": {
+   "at": "2025-12-12T12:00:00.000Z",
+   "windowDays": 45,
+   "redeCount": 4,
+   "totalCount": 23
+  }
+ },
+ "ranking": [
+  {
+   "splitterTitle": "Rua 7 / 12-3",
+   "tipoLocal": "UNIDADE",
+   "nomeCondominio": null,
+   "eventAt": "2026-04-17T12:00:00.000Z",
+   "eventsCount": 2,
+   "redeCount": 3,
+   "totalCount": 22
+  },
+  {
+   "splitterTitle": "cond.Lago - ALÇ° - 2°",
+   "tipoLocal": "CONDOMÍNIO",
+   "nomeCondominio": "Lago - ALÇ° - 2°",
+   "eventAt": "2026-02-20T12:00:00.000Z",
+   "eventsCount": 3,
+   "redeCount": 1,
+   "totalCount": 13
+  },
+  {
+   "splitterTitle": "RES. DAS FLORES BL A - 3°",
+   "tipoLocal": "CONDOMÍNIO",
+   "nomeCondominio": "DAS FLORES BL A - 3°",
+   "eventAt": "2026-01-02T12:00:00.000Z",
+   "eventsCount": 2,
+   "redeCount": 1,
+   "totalCount": 9
+  },
+  {
+   "splitterTitle": "SLE-C-1307-1-2/3",
+   "tipoLocal": "UNIDADE",
+   "nomeCondominio": null,
+   "eventAt": "2025-10-12T12:00:00.000Z",
+   "eventsCount": 1,
+   "redeCount": 1,
+   "totalCount": 7
+  },
+  {
+   "splitterTitle": "BL",
+   "tipoLocal": "UNIDADE",
+   "nomeCondominio": null,
+   "eventAt": "2026-03-04T12:00:00.000Z",
+   "eventsCount": 1,
+   "redeCount": 1,
+   "totalCount": 6
+  },
+  {
+   "splitterTitle": "ED. Central BLOCO b2 - 12°",
+   "tipoLocal": "CONDOMÍNIO",
+   "nomeCondominio": "Central BLOCO b2 - 12°",
+   "eventAt": "2026-06-21T12:00:00.000Z",
+   "eventsCount": 3,
+   "redeCount": 0,
+   "totalCount": 14
+  }
+ ],
+ "titulos": [
+  {
+   "titulo": "SLE-C-1307-1-2/3",
+   "slot": 1,
+   "port": 2,
+   "tipoLocal": "UNIDADE",
+   "nomeCondominio": null,
+   "residencia": false,
+   "alcapao": false,
+   "bloco": null,
+   "andar": null
+  },
+  {
+   "titulo": "RES. DAS FLORES BL A - 3°",
+   "slot": null,
+   "port": null,
+   "tipoLocal": "CONDOMÍNIO",
+   "nomeCondominio": "DAS FLORES BL A - 3°",
+   "residencia": true,
+   "alcapao": false,
+   "bloco": "A",
+   "andar": 3
+  },
+  {
+   "titulo": "POA-X 10/4 COND. Sol Nascente - T°",
+   "slot": null,
+   "port": null,
+   "tipoLocal": "CONDOMÍNIO",
+   "nomeCondominio": "Sol Nascente - T°",
+   "residencia": false,
+   "alcapao": false,
+   "bloco": null,
+   "andar": 0
+  },
+  {
+   "titulo": "ED. Central BLOCO b2 - 12° ",
+   "slot": 2,
+   "port": 12,
+   "tipoLocal": "CONDOMÍNIO",
+   "nomeCondominio": "Central BLOCO b2 - 12°",
+   "residencia": false,
+   "alcapao": false,
+   "bloco": "B2",
+   "andar": 12
+  },
+  {
+   "titulo": "cond.Lago - ALÇ° - 2°",
+   "slot": null,
+   "port": null,
+   "tipoLocal": "CONDOMÍNIO",
+   "nomeCondominio": "Lago - ALÇ° - 2°",
+   "residencia": false,
+   "alcapao": true,
+   "bloco": null,
+   "andar": 2
+  },
+  {
+   "titulo": "CNA-3-14",
+   "slot": 3,
+   "port": 14,
+   "tipoLocal": "UNIDADE",
+   "nomeCondominio": null,
+   "residencia": false,
+   "alcapao": false,
+   "bloco": null,
+   "andar": null
+  },
+  {
+   "titulo": "SEM NUMERO",
+   "slot": null,
+   "port": null,
+   "tipoLocal": "UNIDADE",
+   "nomeCondominio": null,
+   "residencia": false,
+   "alcapao": false,
+   "bloco": null,
+   "andar": null
+  },
+  {
+   "titulo": "",
+   "slot": null,
+   "port": null,
+   "tipoLocal": "UNIDADE",
+   "nomeCondominio": null,
+   "residencia": false,
+   "alcapao": false,
+   "bloco": null,
+   "andar": null
+  },
+  {
+   "titulo": "  Rua 7 / 12-3",
+   "slot": null,
+   "port": null,
+   "tipoLocal": "UNIDADE",
+   "nomeCondominio": null,
+   "residencia": false,
+   "alcapao": false,
+   "bloco": null,
+   "andar": null
+  },
+  {
+   "titulo": "RES.Aurora APTO 4",
+   "slot": null,
+   "port": null,
+   "tipoLocal": "CONDOMÍNIO",
+   "nomeCondominio": "Aurora APTO 4",
+   "residencia": true,
+   "alcapao": false,
+   "bloco": null,
+   "andar": null
+  },
+  {
+   "titulo": "BL",
+   "slot": null,
+   "port": null,
+   "tipoLocal": "UNIDADE",
+   "nomeCondominio": null,
+   "residencia": false,
+   "alcapao": false,
+   "bloco": null,
+   "andar": null
+  },
+  {
+   "titulo": "COND. X – 5°",
+   "slot": null,
+   "port": null,
+   "tipoLocal": "CONDOMÍNIO",
+   "nomeCondominio": "X – 5°",
+   "residencia": false,
+   "alcapao": false,
+   "bloco": null,
+   "andar": 5
+  }
+ ],
+ "complementos": [
+  {
+   "texto": "APTO 42",
+   "andar": 4,
+   "bloco": null
+  },
+  {
+   "texto": "BLOCO C apto 1203",
+   "andar": 12,
+   "bloco": "C"
+  },
+  {
+   "texto": "apartamento 901 bl 2",
+   "andar": 9,
+   "bloco": "2"
+  },
+  {
+   "texto": "casa",
+   "andar": null,
+   "bloco": null
+  },
+  {
+   "texto": "AP 5",
+   "andar": null,
+   "bloco": null
+  },
+  {
+   "texto": "AP 0",
+   "andar": null,
+   "bloco": null
+  },
+  {
+   "texto": "",
+   "andar": null,
+   "bloco": null
+  }
+ ]
+}
