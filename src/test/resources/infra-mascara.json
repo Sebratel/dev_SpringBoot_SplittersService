@@ -1,0 +1,58 @@
+[
+ {
+  "type": "cto_lo",
+  "signalDbm": null,
+  "avaria": null,
+  "protocolo": 100,
+  "esperado": "🔧 INFRAESTRUTURA — Massiva nº 100\n═══════════════════════════════════════\n📍 AP1 · 📡 OLT 02 - CANMV / Placa 1 / Porta 2 · 👥 3\n   🧷 Splitter: CAN-1-2/1, CAN-1-2/2\n───────────────────────────────────────\n📍 AP2 · 📡 — / Placa 4 / Porta 5 · 👥 0\n───────────────────────────────────────\n📊 Total: 2 CTO(s) · 3 clientes afetados"
+ },
+ {
+  "type": "cto_sinal_alto",
+  "signalDbm": " -29,5 ",
+  "avaria": null,
+  "protocolo": 100,
+  "esperado": "🔧 INFRAESTRUTURA — Massiva nº 100\n═══════════════════════════════════════\n📍 AP1 · 📡 OLT 02 - CANMV / Placa 1 / Porta 2 · 👥 3 · 📶 -29,5 dBm\n   🧷 Splitter: CAN-1-2/1, CAN-1-2/2\n───────────────────────────────────────\n📍 AP2 · 📡 — / Placa 4 / Porta 5 · 👥 0 · 📶 -29,5 dBm\n───────────────────────────────────────\n📊 Total: 2 CTO(s) · 3 clientes afetados"
+ },
+ {
+  "type": "cto_sinal_alto",
+  "signalDbm": "-29 dBm",
+  "avaria": null,
+  "protocolo": 100,
+  "esperado": "🔧 INFRAESTRUTURA — Massiva nº 100\n═══════════════════════════════════════\n📍 AP1 · 📡 OLT 02 - CANMV / Placa 1 / Porta 2 · 👥 3 · 📶 -29 dBm\n   🧷 Splitter: CAN-1-2/1, CAN-1-2/2\n───────────────────────────────────────\n📍 AP2 · 📡 — / Placa 4 / Porta 5 · 👥 0 · 📶 -29 dBm\n───────────────────────────────────────\n📊 Total: 2 CTO(s) · 3 clientes afetados"
+ },
+ {
+  "type": "cto_sinal_alto",
+  "signalDbm": "AP1: -29\n\n AP2: -31 ",
+  "avaria": null,
+  "protocolo": 100,
+  "esperado": "🔧 INFRAESTRUTURA — Massiva nº 100\n═══════════════════════════════════════\n📍 AP1 · 📡 OLT 02 - CANMV / Placa 1 / Porta 2 · 👥 3\n   🧷 Splitter: CAN-1-2/1, CAN-1-2/2\n───────────────────────────────────────\n📍 AP2 · 📡 — / Placa 4 / Porta 5 · 👥 0\n───────────────────────────────────────\n📶 Sinal aferido por CTO:\n   • AP1: -29\n   • AP2: -31\n───────────────────────────────────────\n📊 Total: 2 CTO(s) · 3 clientes afetados"
+ },
+ {
+  "type": "cto_sinal_alto",
+  "signalDbm": null,
+  "avaria": null,
+  "protocolo": 100,
+  "esperado": "🔧 INFRAESTRUTURA — Massiva nº 100\n═══════════════════════════════════════\n📍 AP1 · 📡 OLT 02 - CANMV / Placa 1 / Porta 2 · 👥 3\n   🧷 Splitter: CAN-1-2/1, CAN-1-2/2\n───────────────────────────────────────\n📍 AP2 · 📡 — / Placa 4 / Porta 5 · 👥 0\n───────────────────────────────────────\n📊 Total: 2 CTO(s) · 3 clientes afetados"
+ },
+ {
+  "type": "cto_avariada",
+  "signalDbm": null,
+  "avaria": " caixa aberta ",
+  "protocolo": 100,
+  "esperado": "🔧 INFRAESTRUTURA — Massiva nº 100\n═══════════════════════════════════════\n📍 AP1 · 📡 OLT 02 - CANMV / Placa 1 / Porta 2 · 👥 3\n   🧷 Splitter: CAN-1-2/1, CAN-1-2/2\n   🔨 Avaria: caixa aberta\n───────────────────────────────────────\n📍 AP2 · 📡 — / Placa 4 / Porta 5 · 👥 0\n   🔨 Avaria: caixa aberta\n───────────────────────────────────────\n📊 Total: 2 CTO(s) · 3 clientes afetados"
+ },
+ {
+  "type": "backbone",
+  "signalDbm": null,
+  "avaria": null,
+  "protocolo": 100,
+  "esperado": "🔧 INFRAESTRUTURA — Massiva nº 100\n═══════════════════════════════════════\n📡 OLT / Placa(s) / PON(s) afetadas:\n   • OLT 02 - CANMV / Placa 1 / PON 2\n   • — / Placa 4 / PON 5\n───────────────────────────────────────\n👥 Clientes afetados: 3\n🙋 Responsável pela identificação: Ana\n🕐 Início do evento: 02/01/2026, 10:00\n🔎 Identificado às: 02/01/2026, 10:05"
+ },
+ {
+  "type": "backbone",
+  "signalDbm": null,
+  "avaria": null,
+  "protocolo": null,
+  "esperado": "🔧 INFRAESTRUTURA — Massiva (sem número)\n═══════════════════════════════════════\n📡 OLT / Placa(s) / PON(s) afetadas:\n   • OLT 02 - CANMV / Placa 1 / PON 2\n   • — / Placa 4 / PON 5\n───────────────────────────────────────\n👥 Clientes afetados: 3\n🙋 Responsável pela identificação: Ana\n🕐 Início do evento: 02/01/2026, 10:00\n🔎 Identificado às: 02/01/2026, 10:05"
+ }
+]

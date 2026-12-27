@@ -1,5 +1,8 @@
 package br.com.sebratel.splitters.exceptions;
 
+import br.com.sebratel.splitters.massiva.exceptions.MassivaOperacaoException;
+import br.com.sebratel.splitters.painel.support.PainelException;
+import br.com.sebratel.splitters.painel.support.PainelExceptionHandler;
 import com.fasterxml.jackson.databind.JsonMappingException;
 import com.fasterxml.jackson.databind.exc.InvalidFormatException;
 import jakarta.servlet.http.HttpServletRequest;
@@ -16,6 +19,7 @@ import org.springframework.web.method.annotation.MethodArgumentTypeMismatchExcep
 
 import java.time.LocalDateTime;
 import java.util.List;
+import java.util.Map;
 import java.util.stream.Collectors;
 import br.com.sebratel.splitters.dto.ApiResponse;
 import br.com.sebratel.splitters.utils.DatabaseErrorParser;
@@ -41,6 +45,26 @@ public class GlobalExceptionHandler {
     public ResponseEntity<ApiError> handleInvalidMassiveRequest(InvalidMassiveRequestException ex, HttpServletRequest request) {
         log.warn("Invalid massive request: {}", ex.getMessage());
         return buildResponse(HttpStatus.BAD_REQUEST, ex.getMessage(), request, null);
+    }
+
+    @ExceptionHandler(MassivaOperacaoException.class)
+    public ResponseEntity<ApiError> handleMassivaOperacao(MassivaOperacaoException ex, HttpServletRequest request) {
+        log.error("Operacao de massiva nao concluida [{}]: {}", ex.getCodigo(), ex.getMessage(), ex);
+        HttpStatus status = ex.getCodigo().status();
+        return ResponseEntity.status(status).body(ApiError.builder()
+                .timestamp(LocalDateTime.now())
+                .status(status.value())
+                .error(status.getReasonPhrase())
+                .message(ex.getMessage())
+                .path(request.getRequestURI())
+                .success(false)
+                .code(ex.getCodigo().name())
+                .build());
+    }
+
+    @ExceptionHandler(PainelException.class)
+    public ResponseEntity<Map<String, Object>> handlePainel(PainelException ex) {
+        return PainelExceptionHandler.resposta(ex);
     }
 
     @ExceptionHandler(Exception.class)

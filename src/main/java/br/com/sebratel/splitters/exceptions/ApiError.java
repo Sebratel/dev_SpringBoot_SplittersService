@@ -1,6 +1,7 @@
 package br.com.sebratel.splitters.exceptions;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
+import com.fasterxml.jackson.annotation.JsonInclude;
 import lombok.Builder;
 import lombok.Getter;
 
@@ -19,4 +20,7 @@ public class ApiError {
     @Builder.Default
     private boolean success = false;
     private List<String> details;
+    /** Codigo estavel para o cliente decidir o que fazer; nulo nos erros comuns. */
+    @JsonInclude(JsonInclude.Include.NON_NULL)
+    private String code;
 }

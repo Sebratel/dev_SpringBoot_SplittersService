@@ -12,6 +12,12 @@ spring:
       username: ${ERP_DB_USER}
       password: ${ERP_DB_PASS}
       driver-class-name: org.postgresql.Driver
+    # MariaDB do Splitters (massiva_history etc.). Fora do ar, so as rotas de massiva falham.
+    massiva:
+      url: ${MASSIVA_DB_URL:jdbc:mariadb://localhost:3306/DB_Massives}
+      username: ${MASSIVA_DB_USER:}
+      password: ${MASSIVA_DB_PASS:}
+      driver-class-name: org.mariadb.jdbc.Driver
   jpa:
     database-platform: org.hibernate.dialect.PostgreSQLDialect
     show-sql: ${SHOW_SQL:false}
@@ -33,6 +39,49 @@ management:
     distribution:
       percentiles-histogram:
         http.server.requests: true
+
+# Gravacao dupla de massivas (Voalle + MariaDB). Ver docs/MASSIVAS.md.
+massiva:
+  gateway-url: ${MASSIVA_GATEWAY_URL:http://massivas-service:8101}
+  # So quando a URL acima e a do gateway; o massivas-service na rede privada nao pede credencial.
+  gateway-user: ${MASSIVA_GATEWAY_USER:}
+  gateway-pass: ${MASSIVA_GATEWAY_PASS:}
+  connect-timeout: 5s
+  read-timeout: ${MASSIVA_GATEWAY_TIMEOUT:45s}
+  status-encerrado: 4
+  status-cancelado: 8
+  tentativas-consulta: 3
+  intervalo-consulta: 2s
+
+# Leituras e integracoes das telas do Splitters. Tudo opcional. Ver docs/PAINEL.md.
+painel:
+  onu:
+    url: ${ONU_DB_URL:}
+    user: ${ONU_DB_USER:}
+    pass: ${ONU_DB_PASS:}
+    pool-max: 5
+  geogrid:
+    base-url: ${GEOGRID_BASE_URL:}
+    api-key: ${GEOGRID_API_KEY:}
+  autoisp:
+    auth-endpoint: ${AUTOISP_AUTH_ENDPOINT:}
+    events-endpoint: ${AUTOISP_EVENTS_ENDPOINT:}
+    user: ${AUTOISP_USERNAME:}
+    pass: ${AUTOISP_PASSWORD:}
+  osrm:
+    base-url: ${OSRM_BASE_URL:https://router.project-osrm.org}
+    timeout: 8s
+  geocode:
+    # Vazio: Nominatim publico, uma consulta por vez.
+    endpoint: ${REVERSE_GEOCODE_ENDPOINT:}
+    user-agent: ${REVERSE_GEOCODE_USER_AGENT:splitters-service}
+    disabled: ${REVERSE_GEOCODE_DISABLED:false}
+    timeout: 8s
+    min-interval: 1100ms
+  # Dispara WhatsApp real para clientes.
+  hsm-webhook-url: ${MASSIVA_HSM_WEBHOOK_URL:}
+  # Vazio: "Oper. Reparo", "Oper. Tecnologia", "Equipe reparo", "Equipe tecnologia".
+  catalogos-manutencao: ${MAINTENANCE_ERP_CATALOGS:}
 
 elleven:
   client-id: ${ELLEVEN_CLIENT_ID:}
