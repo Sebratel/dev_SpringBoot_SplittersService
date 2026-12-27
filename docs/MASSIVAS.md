@@ -77,3 +77,8 @@ Por isso a conferência periódica do backend do Splitters deve continuar ligada
 `MASSIVA_GATEWAY_USER` e `MASSIVA_GATEWAY_PASS`.
 
 No React, `VITE_MASSIVA_SPLITTERS_SERVICE=true` liga este caminho; desligado, vale o fluxo antigo.
+
+## Health
+
+O MariaDB das massivas não entra no `/actuator/health`: fora do ar, só as rotas de massiva falham
+(`BANCO_INDISPONIVEL`). O health do serviço depende do ERP.
