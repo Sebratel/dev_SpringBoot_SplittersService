@@ -44,19 +44,6 @@ management:
       percentiles-histogram:
         http.server.requests: true
 
-# Gravacao dupla de massivas (Voalle + MariaDB). Ver docs/MASSIVAS.md.
-massiva:
-  gateway-url: ${MASSIVA_GATEWAY_URL:http://massivas-service:8101}
-  # So quando a URL acima e a do gateway; o massivas-service na rede privada nao pede credencial.
-  gateway-user: ${MASSIVA_GATEWAY_USER:}
-  gateway-pass: ${MASSIVA_GATEWAY_PASS:}
-  connect-timeout: 5s
-  read-timeout: ${MASSIVA_GATEWAY_TIMEOUT:45s}
-  status-encerrado: 4
-  status-cancelado: 8
-  tentativas-consulta: 3
-  intervalo-consulta: 2s
-
 # Leituras e integracoes das telas do Splitters. Tudo opcional. Ver docs/PAINEL.md.
 painel:
   onu:
@@ -87,14 +74,29 @@ painel:
   # Vazio: "Oper. Reparo", "Oper. Tecnologia", "Equipe reparo", "Equipe tecnologia".
   catalogos-manutencao: ${MAINTENANCE_ERP_CATALOGS:}
 
-elleven:
-  client-id: ${ELLEVEN_CLIENT_ID:}
-  client-secret: ${ELLEVEN_CLIENT_SECRET:}
-  syndata: ${ELLEVEN_CLIENT_SYNDATA:}
-  grant-type: ${ELLEVEN_CLIENT_GRANT_TYPE:}
-  scope: ${ELLEVEN_CLIENT_SCOPE:}
-
 # O API Gateway manda traceparent e X-Request-Id; o CorrelationFilter os poe no log: [traceId,requestId].
 logging:
   pattern:
     level: "%5p [%X{traceId:-},%X{requestId:-}]"
+
+# Debaixo de "integracao" de proposito: assim nenhum nome destes coincide com variavel de ambiente. Uma variavel
+# ELLEVEN_CLIENT_ID vazia sobrepunha "elleven.client-id" e o valor do Vault nunca chegava ao servico.
+integracao:
+  elleven:
+    client-id: ${ELLEVEN_CLIENT_ID:}
+    client-secret: ${ELLEVEN_CLIENT_SECRET:}
+    syndata: ${ELLEVEN_CLIENT_SYNDATA:}
+    grant-type: ${ELLEVEN_CLIENT_GRANT_TYPE:}
+    scope: ${ELLEVEN_CLIENT_SCOPE:}
+  # Gravacao dupla de massivas (Voalle + MariaDB). Ver docs/MASSIVAS.md.
+  massivas:
+    gateway-url: ${MASSIVA_GATEWAY_URL:http://massivas-service:8101}
+    # So quando a URL acima e a do gateway; o massivas-service na rede privada nao pede credencial.
+    gateway-user: ${MASSIVA_GATEWAY_USER:}
+    gateway-pass: ${MASSIVA_GATEWAY_PASS:}
+    connect-timeout: 5s
+    read-timeout: ${MASSIVA_GATEWAY_TIMEOUT:45s}
+    status-encerrado: 4
+    status-cancelado: 8
+    tentativas-consulta: 3
+    intervalo-consulta: 2s

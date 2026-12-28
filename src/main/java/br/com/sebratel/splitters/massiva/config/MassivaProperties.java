@@ -17,7 +17,7 @@ import java.time.Duration;
  * @param tentativasConsulta quantas vezes consultar o ERP quando a resposta da Voalle nao chegou
  * @param intervaloConsulta  espera entre essas consultas
  */
-@ConfigurationProperties("massiva")
+@ConfigurationProperties("integracao.massivas")
 public record MassivaProperties(
         String gatewayUrl,
         String gatewayUser,
