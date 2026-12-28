@@ -70,7 +70,7 @@ O branch `staging` recebe o código mais atualizado: `main` → `staging` antes 
 
 O código dos endpoints deste serviço **já foi movido** do BFF original (`dev_SpringBoot_APIGateway`) para cá: controllers, services, repositórios e testes, com a mesma resposta (o contrato fica em `contract/routes.json`). O gateway roteia estas rotas para este serviço.
 
-Variáveis de ambiente de banco/integração: ver `.env.example`. No stage elas são definidas na stack do Portainer.
+Variáveis de ambiente de banco/integração: ver `.env.example`. No stage elas vêm do Vault quando `VAULT_ROLE_ID` está na stack, senão das variáveis do Portainer: ver [docs/VAULT.md](docs/VAULT.md).
 
 ## Massivas: gravação no Elleven e no MariaDB
 
