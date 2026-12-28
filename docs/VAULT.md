@@ -35,11 +35,22 @@ vault write auth/approle/role/splitters-service-staging \
 tudo e rode no PowerShell. O comando troca o texto copiado pelo JSON do Vault, sem mostrar valores e sem as chaves vazias:
 
 ```powershell
-$j=[ordered]@{}; Get-Clipboard | ForEach-Object { if ($_ -match '^([A-Z][A-Z0-9_]*)=(.+)$' -and $Matches[1] -notlike 'VAULT_*') { $j[$Matches[1]]=$Matches[2] } }; $j | ConvertTo-Json | Set-Clipboard; "Chaves: $($j.Keys -join ', ')"
+$j=[ordered]@{}; Get-Clipboard | ForEach-Object { if ($_ -match '^([A-Z][A-Z0-9_]*)=(.+)$' -and $Matches[1] -notlike 'VAULT_*') { $n=$Matches[1]; $j[$n]=$Matches[2] -replace '^(["''])(.*)\1$','$2' } }; $j | ConvertTo-Json -Compress | Set-Clipboard; "Chaves: $($j.Keys -join ', ')"
 ```
 
-Na tela do Vault, em `secret/`, crie o segredo `splitters-service/staging`, ligue *JSON* e cole. Depois limpe a área de
-transferência (`Set-Clipboard ' '`).
+O comando tira as aspas em volta dos valores: o Docker as ignora, mas o Vault as guardaria como parte da senha.
+
+Grave pelo console do container do Vault no Portainer (`/bin/ash`), que é HTTPS; a tela do Vault em stage é HTTP. No
+console, cole com **Ctrl+Shift+V** (Ctrl+V não cola):
+
+```sh
+export VAULT_ADDR=http://127.0.0.1:8200
+read -rs VAULT_TOKEN; export VAULT_TOKEN    # cole o token e Enter
+read -rs J; printf %s "$J" | vault kv put -mount=secret splitters-service/staging -    # cole o JSON e Enter
+unset J VAULT_TOKEN
+```
+
+Depois limpe a área de transferência (`Set-Clipboard ' '`).
 
 **3. IDs do AppRole:**
 
