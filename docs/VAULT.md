@@ -73,3 +73,12 @@ Edite a chave no Vault (ou `vault kv patch -mount=secret splitters-service/stagi
 ## Variável nova
 
 Variável nova no `docker-compose-stage.yml` precisa da linha correspondente em `application-vault.yml`; o `VaultConfigTest` falha se faltar.
+
+## Nomes que sobrepõem o Vault
+
+O Spring lê a variável `ELLEVEN_CLIENT_ID` como se fosse a configuração `elleven.client-id`, e variável de ambiente
+vence os arquivos, inclusive o que busca no Vault. Uma variável vazia criada pelo compose apagava o segredo.
+
+- No compose, segredo vai sem `=` (`- ELLEVEN_CLIENT_ID`): só existe no container se estiver na stack.
+- Nas configurações, o nome fica debaixo de `integracao.` (ex.: `integracao.elleven.client-id`), que não coincide com
+  nenhuma variável. O `VariaveisVaziasTest` falha se uma configuração nova voltar a coincidir.

@@ -35,11 +35,6 @@ management:
     vault:
       enabled: false
 
-massiva:
-  gateway-url: ${cofre.MASSIVA_GATEWAY_URL:${MASSIVA_GATEWAY_URL:http://massivas-service:8101}}
-  gateway-user: ${cofre.MASSIVA_GATEWAY_USER:${MASSIVA_GATEWAY_USER:}}
-  gateway-pass: ${cofre.MASSIVA_GATEWAY_PASS:${MASSIVA_GATEWAY_PASS:}}
-
 painel:
   onu:
     url: ${cofre.ONU_DB_URL:${ONU_DB_URL:}}
@@ -62,9 +57,16 @@ painel:
   hsm-webhook-url: ${cofre.MASSIVA_HSM_WEBHOOK_URL:${MASSIVA_HSM_WEBHOOK_URL:}}
   catalogos-manutencao: ${cofre.MAINTENANCE_ERP_CATALOGS:${MAINTENANCE_ERP_CATALOGS:}}
 
-elleven:
-  client-id: ${cofre.ELLEVEN_CLIENT_ID:${ELLEVEN_CLIENT_ID:}}
-  client-secret: ${cofre.ELLEVEN_CLIENT_SECRET:${ELLEVEN_CLIENT_SECRET:}}
-  syndata: ${cofre.ELLEVEN_CLIENT_SYNDATA:${ELLEVEN_CLIENT_SYNDATA:}}
-  grant-type: ${cofre.ELLEVEN_CLIENT_GRANT_TYPE:${ELLEVEN_CLIENT_GRANT_TYPE:}}
-  scope: ${cofre.ELLEVEN_CLIENT_SCOPE:${ELLEVEN_CLIENT_SCOPE:}}
+# Debaixo de "integracao" de proposito: assim nenhum nome destes coincide com variavel de ambiente. Uma variavel
+# ELLEVEN_CLIENT_ID vazia sobrepunha "elleven.client-id" e o valor do Vault nunca chegava ao servico.
+integracao:
+  elleven:
+    client-id: ${cofre.ELLEVEN_CLIENT_ID:${ELLEVEN_CLIENT_ID:}}
+    client-secret: ${cofre.ELLEVEN_CLIENT_SECRET:${ELLEVEN_CLIENT_SECRET:}}
+    syndata: ${cofre.ELLEVEN_CLIENT_SYNDATA:${ELLEVEN_CLIENT_SYNDATA:}}
+    grant-type: ${cofre.ELLEVEN_CLIENT_GRANT_TYPE:${ELLEVEN_CLIENT_GRANT_TYPE:}}
+    scope: ${cofre.ELLEVEN_CLIENT_SCOPE:${ELLEVEN_CLIENT_SCOPE:}}
+  massivas:
+    gateway-url: ${cofre.MASSIVA_GATEWAY_URL:${MASSIVA_GATEWAY_URL:http://massivas-service:8101}}
+    gateway-user: ${cofre.MASSIVA_GATEWAY_USER:${MASSIVA_GATEWAY_USER:}}
+    gateway-pass: ${cofre.MASSIVA_GATEWAY_PASS:${MASSIVA_GATEWAY_PASS:}}
