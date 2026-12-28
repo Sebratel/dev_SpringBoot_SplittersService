@@ -1,6 +1,10 @@
 spring:
   application:
     name: splitters-service
+  cloud:
+    vault:
+      # Desligado por padrao (dev local e testes); o perfil "vault" liga (application-vault.yml).
+      enabled: false
   jackson:
     time-zone: America/Sao_Paulo
   mvc:

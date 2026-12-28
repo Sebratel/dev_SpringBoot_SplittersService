@@ -1,0 +1,70 @@
+# Perfil "vault": busca os segredos no HashiCorp Vault em vez das variaveis do Portainer. Ver docs/VAULT.md.
+# Ligado no compose de staging quando VAULT_ROLE_ID esta na stack. Sem o perfil (dev local e testes), nada muda.
+#
+# As chaves de secret/splitters-service/staging (KV v2) tem o mesmo nome das variaveis de ambiente e entram com o
+# prefixo "cofre.". Sem o prefixo, a variavel vazia que o compose passa venceria o valor do Vault.
+# Cada linha abaixo: Vault, senao variavel de ambiente, senao o padrao do application.yml.
+spring:
+  config:
+    import: vault://secret/splitters-service/staging?prefix=cofre.
+  cloud:
+    vault:
+      enabled: true
+      uri: ${VAULT_ADDR}
+      authentication: APPROLE
+      app-role:
+        role-id: ${VAULT_ROLE_ID}
+        secret-id: ${VAULT_SECRET_ID}
+      # Vault inacessivel, selado ou AppRole invalido: o servico NAO sobe (melhor que subir sem banco).
+      fail-fast: true
+      connection-timeout: 5000
+      read-timeout: 15000
+  datasource:
+    erp:
+      url: ${cofre.ERP_DB_URL:${ERP_DB_URL}}
+      username: ${cofre.ERP_DB_USER:${ERP_DB_USER}}
+      password: ${cofre.ERP_DB_PASS:${ERP_DB_PASS}}
+    massiva:
+      url: ${cofre.MASSIVA_DB_URL:${MASSIVA_DB_URL:jdbc:mariadb://localhost:3306/DB_Massives}}
+      username: ${cofre.MASSIVA_DB_USER:${MASSIVA_DB_USER:}}
+      password: ${cofre.MASSIVA_DB_PASS:${MASSIVA_DB_PASS:}}
+
+# Os segredos so sao lidos no boot: o Vault fora do ar depois disso nao derruba o servico.
+management:
+  health:
+    vault:
+      enabled: false
+
+massiva:
+  gateway-url: ${cofre.MASSIVA_GATEWAY_URL:${MASSIVA_GATEWAY_URL:http://massivas-service:8101}}
+  gateway-user: ${cofre.MASSIVA_GATEWAY_USER:${MASSIVA_GATEWAY_USER:}}
+  gateway-pass: ${cofre.MASSIVA_GATEWAY_PASS:${MASSIVA_GATEWAY_PASS:}}
+
+painel:
+  onu:
+    url: ${cofre.ONU_DB_URL:${ONU_DB_URL:}}
+    user: ${cofre.ONU_DB_USER:${ONU_DB_USER:}}
+    pass: ${cofre.ONU_DB_PASS:${ONU_DB_PASS:}}
+  geogrid:
+    base-url: ${cofre.GEOGRID_BASE_URL:${GEOGRID_BASE_URL:}}
+    api-key: ${cofre.GEOGRID_API_KEY:${GEOGRID_API_KEY:}}
+  autoisp:
+    auth-endpoint: ${cofre.AUTOISP_AUTH_ENDPOINT:${AUTOISP_AUTH_ENDPOINT:}}
+    events-endpoint: ${cofre.AUTOISP_EVENTS_ENDPOINT:${AUTOISP_EVENTS_ENDPOINT:}}
+    user: ${cofre.AUTOISP_USERNAME:${AUTOISP_USERNAME:}}
+    pass: ${cofre.AUTOISP_PASSWORD:${AUTOISP_PASSWORD:}}
+  osrm:
+    base-url: ${cofre.OSRM_BASE_URL:${OSRM_BASE_URL:https://router.project-osrm.org}}
+  geocode:
+    endpoint: ${cofre.REVERSE_GEOCODE_ENDPOINT:${REVERSE_GEOCODE_ENDPOINT:}}
+    user-agent: ${cofre.REVERSE_GEOCODE_USER_AGENT:${REVERSE_GEOCODE_USER_AGENT:splitters-service}}
+    disabled: ${cofre.REVERSE_GEOCODE_DISABLED:${REVERSE_GEOCODE_DISABLED:false}}
+  hsm-webhook-url: ${cofre.MASSIVA_HSM_WEBHOOK_URL:${MASSIVA_HSM_WEBHOOK_URL:}}
+  catalogos-manutencao: ${cofre.MAINTENANCE_ERP_CATALOGS:${MAINTENANCE_ERP_CATALOGS:}}
+
+elleven:
+  client-id: ${cofre.ELLEVEN_CLIENT_ID:${ELLEVEN_CLIENT_ID:}}
+  client-secret: ${cofre.ELLEVEN_CLIENT_SECRET:${ELLEVEN_CLIENT_SECRET:}}
+  syndata: ${cofre.ELLEVEN_CLIENT_SYNDATA:${ELLEVEN_CLIENT_SYNDATA:}}
+  grant-type: ${cofre.ELLEVEN_CLIENT_GRANT_TYPE:${ELLEVEN_CLIENT_GRANT_TYPE:}}
+  scope: ${cofre.ELLEVEN_CLIENT_SCOPE:${ELLEVEN_CLIENT_SCOPE:}}
