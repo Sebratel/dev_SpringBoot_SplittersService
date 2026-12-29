@@ -174,17 +174,17 @@ class LeiturasMassivaTest {
     }
 
     @Test
-    @DisplayName("Reserva recusa splitter com massiva aberta; so administrador justifica e passa")
+    @DisplayName("Dado splitter com massiva aberta, Quando o operador reserva com relato, Entao passa")
     void conflito() {
         JsonNode pedido = json("{'splitterCodes':['S1'],'override':true,'justification':'queda em outro cabo'}");
 
-        PainelException recusa = falha(() -> trava.reservar(pedido, false, "ana"));
+        PainelException recusa = falha(() -> trava.reservar(json("{'splitterCodes':['S1']}"), false, "ana"));
         assertThat(recusa.getStatus().value()).isEqualTo(409);
         assertThat(recusa.getCodigo()).isEqualTo("splitter_conflict");
         assertThat(recusa.getMessage()).isEqualTo("Já existe massiva aberta no mesmo splitter: 100 (M100).");
         assertThat(falha(() -> trava.reservar(json("{'splitterCodes':['S1'],'override':true,'justification':'x'}"),
-                true, "ana"))).isNotNull();
-        assertThat(trava.reservar(pedido, true, "ana")).containsEntry("overridden", true);
+                false, "ana"))).isNotNull();
+        assertThat(trava.reservar(pedido, false, "ana")).containsEntry("overridden", true);
         assertThat(trava.verificar(json("{'splitterCodes':['S1']}"), true).get("conflicts")).asList().hasSize(1);
     }
 
@@ -211,6 +211,9 @@ class LeiturasMassivaTest {
                 Map.of("protocol", 8L, "popSite", "POA", "tipo", ""))).when(eventos).gmudsNaJanela(any());
         assertThat(falha(() -> trava.reservar(pedido, false, "ana")).getMessage())
                 .isEqualTo("Há GMUD em execução de rede de acesso no mesmo site: 7 (SLECE, Cabo).");
+        JsonNode comRelato = json("{'splitterCodes':['L1'],'splitterLabels':['SLE-C-1/2'],'override':true,"
+                + "'justification':'queda em outro cabo'}");
+        assertThat(falha(() -> trava.reservar(comRelato, false, "ana")).getCodigo()).isEqualTo("splitter_conflict");
 
         doThrow(new DataAccessResourceFailureException("fora")).when(eventos).gmudsNaJanela(any());
         assertThat(trava.reservar(pedido, false, "ana")).containsEntry("overridden", false);
