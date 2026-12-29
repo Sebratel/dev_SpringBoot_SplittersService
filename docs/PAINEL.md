@@ -29,6 +29,9 @@ O serviço confia em quem o gateway autenticou. A permissão por usuário é con
 **`X-Splitters-Admin: true` libera a trava de splitter**: outro consumidor do gateway com acesso a
 `/massiva/splitter-guard/reserve` conseguiria mandar esse cabeçalho. Restrinja a rota em `allowed-routes`.
 
+Desde 29/12/2026, o conflito com massiva aberta também é liberado sem ser administrador, com `override` e um relato
+de pelo menos 10 caracteres. O cabeçalho de administrador continua exigido quando há GMUD em execução no site.
+
 `POST /massivas/hsm` dispara WhatsApp real. Não use para testar.
 
 ## Datas

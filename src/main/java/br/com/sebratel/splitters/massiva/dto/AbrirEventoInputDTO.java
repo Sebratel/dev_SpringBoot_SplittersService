@@ -18,7 +18,7 @@ import java.util.List;
  * @param refreshAffectedCount      a descricao e a automatica: a linha de clientes afetados e recalculada por ponto
  * @param keepOpenWithoutClients    evento de sistema: nao encerra por falta de clientes
  * @param includeConflictingClients inclui tambem quem ja esta em outro evento
- * @param overrideJustification     administrador passando por cima do conflito de splitter
+ * @param overrideJustification     relato que libera o conflito de splitter
  * @param infra                     nulo quando nao foi pedido protocolo de infraestrutura
  */
 public record AbrirEventoInputDTO(

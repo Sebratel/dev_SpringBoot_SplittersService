@@ -25,7 +25,8 @@ import java.util.stream.Collectors;
 
 /**
  * Impede duas massivas abertas no mesmo splitter: confere as que ja estao abertas e reserva os splitters enquanto a
- * abertura acontece. Administrador passa por cima do conflito com justificativa, que fica no log.
+ * abertura acontece. O conflito com massiva e liberado com relato, que fica no log; com GMUD em execucao, so por
+ * administrador.
  */
 @Slf4j
 @Service
@@ -63,8 +64,9 @@ public class TravaSplitterService {
             return Resposta.mapa("skipped", true, "token", null);
         }
         String justificativa = Valores.texto(corpo.path("justification"));
-        boolean liberado = admin && corpo.path("override").asBoolean() && justificativa.length() >= MIN_JUSTIFICATIVA;
         Conflitos conflitos = conflitos(codigos, corpo);
+        boolean liberado = corpo.path("override").asBoolean() && justificativa.length() >= MIN_JUSTIFICATIVA
+                && (admin || conflitos.gmuds().isEmpty());
         if (!conflitos.vazio() && !liberado) {
             throw recusa("splitter_conflict", mensagem(conflitos), Resposta.mapa("conflicts", conflitos.massivas(),
                     "gmudConflicts", conflitos.gmuds(), "canOverride", admin));
@@ -77,7 +79,7 @@ public class TravaSplitterService {
                     + ". Aguarde alguns minutos e tente de novo.", Resposta.mapa("held", deOutros));
         }
         if (!conflitos.vazio()) {
-            log.warn("Conflito de splitter liberado por administrador {}: massivas {}, GMUDs {}, splitters {}, "
+            log.warn("Conflito de splitter liberado por {}: massivas {}, GMUDs {}, splitters {}, "
                             + "justificativa: {}", operador, protocolos(conflitos.massivas()),
                     protocolos(conflitos.gmuds()), codigos, justificativa);
         }
