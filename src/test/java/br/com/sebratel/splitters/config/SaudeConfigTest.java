@@ -34,7 +34,7 @@ class SaudeConfigTest {
         HikariDataSource dataSource = new HikariDataSource();
         dataSource.setJdbcUrl(url);
         dataSource.setInitializationFailTimeout(-1);
-        dataSource.setConnectionTimeout(500);
+        dataSource.setConnectionTimeout(5000);
         return dataSource;
     }
 
